@@ -1,101 +1,177 @@
+Cybersecurity Assessment Methodology and Test Plan
 
+1. Assessment Purpose
+
+The purpose of this assessment is to identify and evaluate potential security weaknesses in a simulated enterprise IT infrastructure and student portal environment.
+
+The assessment focuses on network security, identity and access management, web application security, data protection and security monitoring.
+
+2. Assessment Approach
+
+The assessment follows five stages:
+
+Define objectives and scope.
+
+Identify infrastructure assets and security controls.
+
+Perform controlled security tests using simulated scenarios and documented evidence.
+
+Analyse results and evaluate risks.
+
+Develop security recommendations and prepare the final report.
+
+3. Assessment Scope
+
+The assessment covers:
+
+Network architecture and segmentation.
+
+Firewall security principles.
+
+Administrator authentication and MFA.
+
+Web application access control.
+
+HTTPS and data protection.
+
+SHA-256 file integrity verification.
+
+Security log analysis.
+
+4. Test Plan
+
+Test ID
+
+Assessment Area
+
+Test Description
+
+Expected Secure Result
+
+T01
+
+Network Security
+
+Review network segmentation
+
+Unauthorised traffic restricted
+
+T02
+
+Firewall
+
+Review permitted network services
+
+Only necessary traffic allowed
+
+T03
+
+Authentication
+
+Examine password strength
+
+Weak passwords rejected
 
 T04
 
-Administrator MFA assessment
+MFA
 
-Documentary
+Review administrator authentication
 
-Pending
-
-EV-05
+Second factor required
 
 T05
 
-IDOR access-control test
+IDOR
 
-Simulated
+Compare access to own and another student's record using authorised test accounts
 
-Pending
-
-EV-06
+Access to another student's record denied
 
 T06
 
-HTTPS connection inspection
+HTTPS
 
-Practical
+Review portal connection security
 
-Pending
-
-EV-07
+Valid HTTPS connection
 
 T07
 
-SHA-256 integrity comparison
+File Integrity
 
-Practical
+Compare SHA-256 digests
 
-Pending
-
-EV-08
+Modified file produces a different digest
 
 T08
 
-Security log analysis
+Log Analysis
 
-Simulated
+Examine repeated login failures
 
-Pending
+Suspicious activity identified and investigated
 
-4. Evidence Recording Format
+5. Evidence Collection
 
-Each evidence item should contain:
+Evidence will be recorded using:
 
-Evidence ID.
+Simulated network architecture diagrams.
 
-Related test ID.
+Test case results.
 
-Test objective.
+Screenshots from browser-based tools.
 
-Method used.
+Sample security logs.
 
-Observed result.
+SHA-256 digest comparisons.
 
-Screenshot or supporting reference.
+Documented observations.
 
-Security interpretation.
+Each evidence item will have a unique reference ID.
 
-Date of collection.
+6. Risk Assessment
 
-5. Evidence Handling
+Each finding will be assessed using:
 
-Do not include real passwords or confidential information.
+Risk Score = Likelihood × Impact
 
-Use simulated student accounts and records.
+Both likelihood and impact will be evaluated on a scale of 1 to 5.
 
-Preserve original evidence files.
+The assessment will classify findings as:
 
-Record any modifications to test data.
+Low
 
-Do not claim a test was completed without supporting evidence.
+Medium
 
-Use official documentation to support technical interpretations.
+High
 
-6. Evidence Quality
+Critical
 
-Evidence should be:
+7. Assessment Limitations
 
-Relevant to the test objective.
+This is an educational assessment using simulated scenarios, browser-based resources and official documentation.
 
-Accurate and reproducible.
+No unauthorised penetration testing, scanning or access to production systems is performed.
 
-Clearly labelled.
+8. Expected Deliverables
 
-Traceable to its source.
+Network architecture documentation.
 
-Sufficient to support the associated finding.
+Cybersecurity assessment methodology.
 
-7. Conclusion
+Security test plan.
 
-A properly maintained evidence register improves assessment accuracy, traceability and professional reporting quality.
+Evidence register.
+
+Risk assessment matrix.
+
+Security findings.
+
+Mitigation recommendations.
+
+Final technical report.
+
+9. Conclusion
+
+A structured assessment methodology provides a repeatable approach to identifying security weaknesses, evaluating risks and recommending appropriate security controls in telecom and IT infrastructure environments.
