@@ -84,7 +84,7 @@ EV-06
 
 T01 / N05
 
-IPv4 forwarding and routing configuration
+IPv4 forwarding and routing configuration Verified
 
 NetSim
 
