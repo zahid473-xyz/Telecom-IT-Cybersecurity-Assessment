@@ -82,15 +82,13 @@ Configuration Verified; Enforcement Not Fully Tested
 
 EV-06
 
-T01 / N05
-
-IPv4 forwarding and routing configuration Verified
-
-NetSim
-
-IPv4 forwarding was enabled and four connected network routes were observed on the firewall.
-
-Configuration 
+Field	Correct content
+Evidence ID	EV-06
+Related Test	T01 / N05
+Evidence Description	IPv4 forwarding and routing configuration
+Source / Tool	NetSim
+Observation	IPv4 forwarding was enabled and four connected network routes were observed on the firewall.
+Result	Configuration Verified
 
 3. Evidence Recording Requirements
 
