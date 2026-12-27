@@ -1,177 +1,171 @@
-Cybersecurity Assessment Methodology and Test Plan
+Cybersecurity Assessment – Evidence Register
 
-1. Assessment Purpose
+1. Purpose
 
-The purpose of this assessment is to identify and evaluate potential security weaknesses in a simulated enterprise IT infrastructure and student portal environment.
+This register records the evidence collected during the Telecom & IT Infrastructure Cybersecurity Assessment.
 
-The assessment focuses on network security, identity and access management, web application security, data protection and security monitoring.
+Each evidence item is linked to its relevant assessment test to maintain traceability, accuracy and reproducibility.
 
-2. Assessment Approach
+2. Evidence Register
 
-The assessment follows five stages:
+Evidence ID
 
-Define objectives and scope.
+Related Test
 
-Identify infrastructure assets and security controls.
+Evidence Description
 
-Perform controlled security tests using simulated scenarios and documented evidence.
+Source / Tool
 
-Analyse results and evaluate risks.
+Observation
 
-Develop security recommendations and prepare the final report.
+Result
 
-3. Assessment Scope
+EV-01
 
-The assessment covers:
+T01 / N01
 
-Network architecture and segmentation.
+Student network gateway connectivity
 
-Firewall security principles.
+NetSim
 
-Administrator authentication and MFA.
+One reply was observed from the student gateway. Direct student-to-database connectivity was not conclusively established.
 
-Web application access control.
+Inconclusive
 
-HTTPS and data protection.
+EV-02
 
-SHA-256 file integrity verification.
+T01 / N02
 
-Security log analysis.
+Student-to-administration network access
 
-4. Test Plan
+NetSim
 
-Test ID
+Student-to-administration connectivity was not conclusively established. Firewall forwarding rules include a final drop rule.
 
-Assessment Area
+Inconclusive
 
-Test Description
+EV-03
 
-Expected Secure Result
+T01 / N03
 
-T01
+Administration-to-management connectivity
 
-Network Security
+NetSim
 
-Review network segmentation
+Interfaces and IP configurations were present, but neighbour tables and switch MAC table remained empty.
 
-Unauthorised traffic restricted
+Not Verified
 
-T02
+EV-04
 
-Firewall
+T01 / N04
 
-Review permitted network services
+Web-server-to-database connectivity
 
-Only necessary traffic allowed
+NetSim
 
-T03
+Gateway and IP reachability observations were obtained. Database TCP port 5432 was listening, but application-level TCP connectivity was not conclusively established.
 
-Authentication
+Partially Verified
 
-Examine password strength
+EV-05
 
-Weak passwords rejected
+T01 / N05
 
-T04
+Firewall forwarding configuration
 
-MFA
+NetSim
 
-Review administrator authentication
+Established/related traffic is accepted, Web Server to Database TCP port 5432 is permitted, and unmatched forwarded traffic is dropped.
 
-Second factor required
+Configuration Verified; Enforcement Not Fully Tested
 
-T05
+EV-06
 
-IDOR
+T01 / N05
 
-Compare access to own and another student's record using authorised test accounts
+IPv4 forwarding and routing configuration
 
-Access to another student's record denied
+NetSim
 
-T06
+IPv4 forwarding was enabled and four connected network routes were observed on the firewall.
 
-HTTPS
+Configuration Verified
 
-Review portal connection security
+3. Evidence Recording Requirements
 
-Valid HTTPS connection
+Each evidence item should contain:
 
-T07
+Unique Evidence ID.
 
-File Integrity
+Related assessment test ID.
 
-Compare SHA-256 digests
+Evidence description and objective.
 
-Modified file produces a different digest
+Source or tool used.
 
-T08
+Actual observation or test output.
 
-Log Analysis
+Test result and interpretation.
 
-Examine repeated login failures
+Screenshot or supporting file reference, where available.
 
-Suspicious activity identified and investigated
+Date of evidence collection, where recorded.
 
-5. Evidence Collection
+4. Evidence Quality and Handling
 
-Evidence will be recorded using:
+Evidence must be:
 
-Simulated network architecture diagrams.
+Relevant to the assessment objective.
 
-Test case results.
+Accurate and based on actual observations.
 
-Screenshots from browser-based tools.
+Clearly labelled and traceable.
 
-Sample security logs.
+Reproducible where practical.
 
-SHA-256 digest comparisons.
+Preserved in its original form.
 
-Documented observations.
+Do not include real passwords, confidential information or unauthorised production data.
 
-Each evidence item will have a unique reference ID.
+Do not claim a test was completed successfully without supporting evidence.
 
-6. Risk Assessment
+5. Result Classification
 
-Each finding will be assessed using:
+Result
 
-Risk Score = Likelihood × Impact
+Meaning
 
-Both likelihood and impact will be evaluated on a scale of 1 to 5.
+Verified
 
-The assessment will classify findings as:
+The expected result was supported by observed evidence.
 
-Low
+Partially Verified
 
-Medium
+Some expected conditions were observed, but the complete test was not established.
 
-High
+Inconclusive
 
-Critical
+Available evidence was insufficient to determine the outcome.
 
-7. Assessment Limitations
+Not Verified
 
-This is an educational assessment using simulated scenarios, browser-based resources and official documentation.
+The test could not be completed or the required result could not be established.
 
-No unauthorised penetration testing, scanning or access to production systems is performed.
+Configuration Verified
 
-8. Expected Deliverables
+The relevant configuration was observed, but enforcement was not necessarily demonstrated.
 
-Network architecture documentation.
+6. Assessment Limitations
 
-Cybersecurity assessment methodology.
+This evidence register relates to an educational assessment conducted using a simulated network environment and browser-based resources.
 
-Security test plan.
+Simulation limitations may affect connectivity tests and the availability of detailed traffic evidence.
 
-Evidence register.
+Configuration observations must not be presented as proof of successful security enforcement.
 
-Risk assessment matrix.
+7. Conclusion
 
-Security findings.
+This evidence register provides a traceable record of the observations collected during the cybersecurity assessment.
 
-Mitigation recommendations.
-
-Final technical report.
-
-9. Conclusion
-
-A structured assessment methodology provides a repeatable approach to identifying security weaknesses, evaluating risks and recommending appropriate security controls in telecom and IT infrastructure environments.
+It supports technical findings, risk evaluation and security recommendations while distinguishing confirmed results from incomplete or unverified tests.
