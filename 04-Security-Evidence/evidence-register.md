@@ -90,7 +90,7 @@ NetSim
 
 IPv4 forwarding was enabled and four connected network routes were observed on the firewall.
 
-Configuration Verified
+Configuration 
 
 3. Evidence Recording Requirements
 
