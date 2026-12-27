@@ -154,6 +154,10 @@ Environment: NetSim browser-based network simulation.
 
 **Assessment:** IP connectivity and service availability were verified. Successful TCP application connectivity was not conclusively established.
 
+### 7.3 N05 – Test ID	Assessment	Evidence / Observation	Result
+
+| N05 | Unnecessary inter-network traffic | Firewall forwarding rules reviewed; IPv4 forwarding and four connected routes verified; final drop rule present | Configuration verified; enforcement not fully tested |
+
 ### 7.3 Firewall Configuration Verification
 
 | Verification | Observed Result |
