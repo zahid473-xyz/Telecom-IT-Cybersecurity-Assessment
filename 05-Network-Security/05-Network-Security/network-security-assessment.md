@@ -122,41 +122,65 @@ These observations describe the proposed architecture. They do not independently
 
 7. Test Results
 
-Test ID
+## 7. Test Results
 
-Result
+Environment: NetSim browser-based network simulation.
 
-Evidence
+### 7.1 N01 – Student-to-Database Access
 
-N01
+**Objective:** Verify whether the Student PC can access the Database Server without authorisation.
 
-Not tested
+| Test | Command / Evidence | Observation |
+|---|---|---|
+| Student gateway | `ping 10.10.10.1` | One ping reply observed |
+| Student-to-database ICMP | `ping 10.10.30.10` | Command remained waiting; no conclusive result |
+| Student-to-database TCP | `nc -z -w 3 10.10.30.10 5432` | No visible response |
+| Connection tracking | `conntrack -L` | TCP NEW connection attempt observed from 10.10.10.10 to 10.10.30.10:5432 |
 
-Pending
+**Assessment:** Student-to-database access restriction remains unverified. The observed NEW connection state does not independently establish whether the connection was accepted or blocked.
 
-N02
+### 7.2 N04 – Web-Server-to-Database Access
 
-Not tested
+**Objective:** Verify authorised application communication between the Web Server and Database Server.
 
-Pending
+| Test | Command / Evidence | Observation |
+|---|---|---|
+| Web Server gateway | `ping 10.10.20.1` | Successful |
+| Database gateway | `ping 10.10.30.1` | Successful |
+| Web-to-database ICMP | `ping 10.10.30.10` | One ping reply observed |
+| Database service | `ss -tlnu` | TCP port 5432 listening |
+| Firewall rule | `nft list ruleset` | Allow rule for TCP port 5432 present |
+| Connection tracking | `conntrack -L` | Multiple TCP NEW entries observed from 10.10.20.10 to 10.10.30.10:5432 |
 
-N03
+**Assessment:** IP connectivity and service availability were verified. Successful TCP application connectivity was not conclusively established.
 
-Not tested
+### 7.3 Firewall Configuration Verification
 
-Pending
+| Verification | Observed Result |
+|---|---|
+| Firewall eth0 | 10.10.10.1/24 – UP |
+| Firewall eth1 | 10.10.20.1/24 – UP |
+| Firewall eth2 | 10.10.30.1/24 – UP |
+| IP forwarding | Enabled (1) |
+| Firewall routing table | Three connected networks present |
+| Established connection rule | Present |
+| Web-to-database TCP 5432 allow rule | Present |
+| Final drop rule | Present |
+| Forward chain policy | ACCEPT |
 
-N04
+**Assessment:** Firewall addressing, routing and rule configuration were verified. The forward chain has an ACCEPT policy, with a final explicit DROP rule for unmatched traffic.
 
-Not tested
+### 7.4 Overall Test Status
 
-Pending
+| Test ID | Result |
+|---|---|
+| N01 – Student-to-database access | Inconclusive |
+| N02 – Student-to-administration access | Not tested |
+| N03 – Administration-to-management access | Not tested |
+| N04 – Web-server-to-database access | Partially verified |
+| N05 – Unnecessary inter-network traffic | Not tested |
 
-N05
-
-Not tested
-
-Pending
+Note: All results are from a simulated environment and do not represent production network testing.
 
 8. Potential Security Risks
 
@@ -188,8 +212,21 @@ Periodically review network access policies.
 
 10. Assessment Conclusion
 
-The proposed architecture provides a foundation for network security assessment through logical separation of student, administration and server environments.
+## 10. Assessment Conclusion
 
-Further configuration review and controlled testing are necessary to verify the effectiveness of network segmentation and firewall controls.
+The preliminary architecture review and selected technical verification activities were completed using the NetSim browser-based network simulator.
 
-Assessment Status: Preliminary architecture review completed; technical verification pending.
+The assessment verified:
+
+- Firewall interface addressing and operational status.
+- Routing between the configured network segments.
+- IP forwarding functionality.
+- Presence of the intended firewall filtering rules.
+- Basic IP connectivity between the Web Server and Database Server.
+- Availability of the Database Server test listener on TCP port 5432.
+
+However, successful TCP application connectivity and effective restriction of unauthorised Student-to-Database access were not conclusively demonstrated.
+
+Additional testing is required for the remaining network access controls.
+
+**Assessment Status:** Preliminary architecture review completed; selected technical configurations verified; security enforcement testing partially completed.
