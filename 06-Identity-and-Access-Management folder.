@@ -205,6 +205,21 @@ Adopt a risk-based password policy aligned with current NIST guidance. Screen ne
 
 Evidence Status: Scenario-based assessment; no live passwords or production authentication system were tested.
 
+### NIST Password Security Benchmark
+
+The assessment uses NIST SP 800-63B-4 as a reference benchmark.
+
+Key requirements include:
+
+1. Minimum 15-character passwords when passwords are used as a single authentication factor.
+2. Minimum 8 characters when passwords are used as part of multi-factor authentication.
+3. Block commonly used, expected and compromised passwords.
+4. Do not impose arbitrary character-composition rules.
+5. Do not require routine periodic password changes unless there is evidence of compromise.
+6. Permit password lengths of at least 64 characters.
+
+These requirements are used as assessment criteria. They do not establish that the simulated environment implements or enforces them.
+
 Reference Guidance
 
 NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025.
