@@ -44,17 +44,18 @@ Student-to-administration connectivity was not conclusively established. Firewal
 
 Inconclusive
 
-EV-03
+EV-03 — Administration-to-management connectivity
 
-T01 / N03
+Technical interpretation:
 
-Administration-to-management connectivity
-
-NetSim
-
-Interfaces and IP configurations were present, but neighbour tables and switch MAC table remained empty.
+- Switch interfaces were previously observed as UP.
+- Administration PC and Management PC had IP configurations.
+- The switch MAC address table remains empty.
+- The PCs' neighbour tables were also empty.
+- Ping connectivity was not established.
 
 Not Verified
+We cannot conclude that the network is secure or insecure from this result. The Layer 2 connectivity test remains unverified.
 
 EV-04
 
