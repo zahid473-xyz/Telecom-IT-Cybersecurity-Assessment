@@ -205,6 +205,16 @@ Adopt a risk-based password policy aligned with current NIST guidance. Screen ne
 
 Evidence Status: Scenario-based assessment; no live passwords or production authentication system were tested.
 
+### Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-02-F01 | Password length requirements | Reference reviewed; implementation not tested |
+| IAM-02-F02 | Common and compromised password blocking | Reference reviewed; implementation not tested |
+| IAM-02-F03 | Password composition requirements | Reference reviewed; implementation not tested |
+| IAM-02-F04 | Periodic password changes | Reference reviewed; implementation not tested |
+| IAM-02-F05 | Support for long passwords | Reference reviewed; implementation not tested |
+
 ### NIST Password Security Benchmark
 
 The assessment uses NIST SP 800-63B-4 as a reference benchmark.
