@@ -122,8 +122,6 @@ These observations describe the proposed architecture. They do not independently
 
 7. Test Results
 
-## 7. Test Results
-
 Environment: NetSim browser-based network simulation.
 
 ### 7.1 N01 – Student-to-Database Access
@@ -242,7 +240,7 @@ N04 - EV-04
 | Firewall rule | `nft list ruleset` | Allow rule for TCP port 5432 present |
 | Connection tracking | `conntrack -L` | Multiple TCP NEW entries observed from 10.10.20.10 to 10.10.30.10:5432 |
 
-**Assessment:** "Basic IP connectivity and database service availability were observed. Successful TCP application connectivity was not conclusively established."
+**Assessment** "Basic IP connectivity and database service availability were observed. Successful TCP application connectivity was not conclusively established."
 
 ### 7.5 N05 – Firewall Forwarding and Routing Configuration
 
