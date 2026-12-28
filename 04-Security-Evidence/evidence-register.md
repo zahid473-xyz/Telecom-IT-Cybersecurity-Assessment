@@ -32,7 +32,8 @@ Interface	eth0
 Connected network	10.10.10.0/24
 Student PC IP	10.10.10.10
 
-Technical interpretation: 
+Technical interpretation:
+
 The Student PC has a valid default route pointing to the expected firewall gateway. Its interface is UP, but gateway connectivity remains unverified because the ping produced no reply.
 
 EV-02
@@ -44,10 +45,13 @@ EV-02 — Firewall configuration review
 The forwarding chain contains:
 
 1. established,related accept — permits established and related traffic.
-2. Web Server 10.10.20.10 to Database 10.10.30.10, TCP port 5432 — explicitly permitted.
-3. drop — drops all unmatched forwarded traffic reaching this rule.
+
+3. Web Server 10.10.20.10 to Database 10.10.30.10, TCP port 5432 — explicitly permitted.
+
+4. drop — drops all unmatched forwarded traffic reaching this rule.
 
 Important:
+
 The Student-to-Administration traffic does not match the specific Web-to-Database allow rule. The final DROP rule is therefore configured to drop that forwarded traffic, assuming it traverses this chain.
 
 EV-03 — Administration-to-management connectivity
@@ -61,6 +65,7 @@ Technical interpretation:
 - Ping connectivity was not established.
 
 Not Verified
+
 We cannot conclude that the network is secure or insecure from this result. The Layer 2 connectivity test remains unverified.
 
 EV-04
@@ -78,11 +83,13 @@ Database Server	10.10.30.10/24	10.10.30.1	Verified
 Database TCP listener	Port 5432	—	Listening
 
 Database Server:~$ ip address show
+
 1: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP
     link/ether 02:00:00:00:00:03 brd ff:ff:ff:ff:ff:ff
     inet 10.10.30.10/24 scope global eth0
     
 Database Server:~$ ip route show
+
 default via 10.10.30.1 dev eth0
 10.10.30.0/24 dev eth0 proto kernel scope link src 10.10.30.10
 
@@ -99,13 +106,26 @@ Firewall forwarding configuration
 Technical interpretation:
 
 Rule	Interpretation
-Input policy: ACCEPT	Traffic destined for the firewall is accepted by default.
-Forward policy: ACCEPT	The chain's default policy is ACCEPT.
+
+Input policy: 
+ACCEPT	Traffic destined for the firewall is accepted by default.
+Forward policy: 
+ACCEPT	The chain's default policy is ACCEPT.
+
 Established/related ACCEPT	Existing related connections are permitted.
-Web 10.10.20.10 → Database 10.10.30.10, TCP 5432 ACCEPT	This specific application traffic is permitted.
+
+Web 10.10.20.10 → Database 10.10.30.10, TCP 5432 ACCEPT	
+This specific application traffic is permitted.
+
 Final DROP	All other forwarded traffic that reaches this rule is dropped.
+
 Output policy: ACCEPT	Traffic originating from the firewall is accepted by default.
-Important security observation: Although the forward-chain policy is ACCEPT, the final unconditional DROP rule effectively restricts unmatched forwarded traffic. The input and output chains remain permissive.
+
+Important security observation: 
+
+Although the forward-chain policy is ACCEPT, the final unconditional DROP rule effectively restricts unmatched forwarded traffic. 
+
+The input and output chains remain permissive.
 
 Configuration Verified; Enforcement Not Fully Tested
 
@@ -120,17 +140,31 @@ net.ipv4.ip_forward = 1
 
 NetSim
 
-Interpretation: IPv4 forwarding is enabled on the simulated firewall. This allows the system to route IPv4 packets between its network interfaces, subject to routing and firewall rules.
+Interpretation: 
+
+IPv4 forwarding is enabled on the simulated firewall. 
+
+This allows the system to route IPv4 packets between its network interfaces, subject to routing and firewall rules.
 
 EV-06 — Routing table verification
+
 Network	Interface	Gateway/interface IP
+
 Student 10.10.10.0/24	eth0	10.10.10.1
+
 Web Server 10.10.20.0/24	eth1	10.10.20.1
+
 Database 10.10.30.0/24	eth2	10.10.30.1
+
 Administration 10.10.40.0/24	eth3	10.10.40.1
+
 Four connected routes verified
 
-Technical interpretation: The firewall has connected routes for all four network segments. This confirms the routing configuration, but does not independently prove end-to-end connectivity between the networks.
+Technical interpretation: 
+
+The firewall has connected routes for all four network segments. 
+
+This confirms the routing configuration, but does not independently prove end-to-end connectivity between the networks.
 
 3. Evidence Recording Requirements
 
@@ -165,10 +199,6 @@ Clearly labelled and traceable.
 Reproducible where practical.
 
 Preserved in its original form.
-
-Do not include real passwords, confidential information or unauthorised production data.
-
-Do not claim a test was completed successfully without supporting evidence.
 
 5. Result Classification
 
