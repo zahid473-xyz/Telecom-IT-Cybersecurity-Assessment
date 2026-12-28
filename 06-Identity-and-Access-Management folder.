@@ -101,3 +101,93 @@ Controls will be classified according to the evidence available. A documented se
 7. Assessment Status
 
 Status: Assessment foundation prepared; technical evidence collection pending.
+
+8. Technical Assessment and Test Results
+
+8.1 IAM-01 – Administrator Multi-Factor Authentication
+
+Reference Guidance
+
+CISA and MS-ISAC, Joint Cybersecurity Advisory – AA24-046A: Guidance recommends phishing-resistant MFA for privileged accounts and access to critical systems.
+
+NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025: Defines authentication factors and technical requirements for authenticators.
+
+Reference Links:
+
+CISA: https://www.cisa.gov/
+
+NIST SP 800-63B-4: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
+
+Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live administrator account configuration.
+
+Assessment Objective
+
+Determine whether privileged administrator accounts are protected by multi-factor authentication.
+
+Security Requirement
+
+All privileged administrator accounts should use MFA to reduce the risk of unauthorised access resulting from compromised passwords.
+
+Assessment Scenario
+
+A simulated administrator account has password-based authentication enabled, but MFA is not enabled.
+
+Test Details
+
+Item
+
+Description
+
+Test ID
+
+IAM-01
+
+Assessment Area
+
+Authentication Security
+
+Asset
+
+Administrator Account
+
+Control
+
+Multi-Factor Authentication
+
+Test Type
+
+Scenario-Based Security Control Review
+
+Expected Condition
+
+MFA enabled for privileged accounts
+
+Test Procedure
+
+Identify the privileged administrator account.
+
+Review the documented authentication configuration.
+
+Determine whether password authentication is the only required factor.
+
+Check whether an additional authentication factor is configured.
+
+Compare the observed condition against the security requirement.
+
+Record the finding and supporting evidence.
+
+Observed Scenario
+
+Password authentication is enabled, but MFA is not configured for the administrator account.
+
+Security Finding
+
+The administrator account relies on a single authentication factor. If its password is compromised, an attacker may be able to access the account without overcoming an additional authentication challenge.
+
+Assessment Result: MFA control not satisfied in the supplied scenario.
+
+Recommendation
+
+Enable MFA for all privileged accounts. Prefer phishing-resistant authentication methods where supported, and maintain secure recovery procedures.
+
+Evidence Status: Scenario-based evidence; live account configuration has not been independently tested.
