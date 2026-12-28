@@ -166,6 +166,10 @@ The firewall has connected routes for all four network segments.
 
 This confirms the routing configuration, but does not independently prove end-to-end connectivity between the networks.
 
+| EV-07 | IAM-02 | Password security control review | Official documentation / assessment review | Password policy requirements reviewed; actual system enforcement not tested | Documentary Review |
+
+Important: This is documentary evidence, not proof that a live system enforces the password controls.
+
 3. Evidence Recording Requirements
 
 Each evidence item should contain:
