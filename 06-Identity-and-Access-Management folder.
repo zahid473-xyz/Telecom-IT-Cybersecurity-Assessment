@@ -388,3 +388,66 @@ Reply Added when finished.
 **Overall result:** Documentary assessment completed. MFA deployment and enforcement could not be verified because no live authentication platform was available for testing.
 
 **Security recommendation:** Require phishing-resistant MFA for privileged accounts and remote administrative access wherever technically supported.
+
+## 8.4 IAM-04 – Privileged Access Management (PAM) Assessment
+
+### 1. Assessment Objective
+
+To evaluate controls governing privileged accounts and administrative access within the simulated enterprise IT infrastructure.
+
+### 2. Scope
+
+The assessment covers:
+
+- Administrator and standard user accounts.
+- Least-privilege access.
+- Separation of administrative and normal user activities.
+- Privileged account restrictions.
+- Administrative activity logging.
+- Periodic privileged access reviews.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-04-C01 | Users should receive only the permissions required for their responsibilities. |
+| IAM-04-C02 | Administrator accounts should be separate from standard user accounts. |
+| IAM-04-C03 | Privileged access should be restricted to authorized personnel. |
+| IAM-04-C04 | Privileged activities should be logged and monitored. |
+| IAM-04-C05 | Privileged permissions should be reviewed periodically. |
+
+### 4. Assessment Method
+
+Review official security guidance and evaluate the required privileged access controls against the simulated enterprise environment.
+
+The assessment considers the security requirements of administrator access to network devices, servers, databases and IT infrastructure management systems.
+
+### 5. Security Risks
+
+Inadequate privileged access management may result in:
+
+- Unauthorized system configuration changes.
+- Excessive access to sensitive information.
+- Misuse of administrator privileges.
+- Increased impact from compromised administrator credentials.
+- Reduced accountability for administrative activities.
+
+### 6. Expected Security Outcome
+
+Privileged access should follow least-privilege principles, use dedicated administrative accounts, require strong authentication, and maintain auditable records of administrative activities.
+
+### 7. Assessment Limitation
+
+This is a documentary security assessment. No live identity management platform or privileged access management system is available to verify actual account permissions, administrative activity or access enforcement.
+
+### 8. Official References
+
+1. NIST SP 800-53 Rev. 5 – Security and Privacy Controls
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+2. NIST SP 800-53 AC-6 – Least Privilege
+   https://csrc.nist.gov/projects/risk-management/sp800-53-controls/release-search
+
+3. CISA – Cross-Sector Cybersecurity Performance Goals
+   https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+   
