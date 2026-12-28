@@ -74,9 +74,15 @@ T01 / N05
 
 Firewall forwarding configuration
 
-NetSim
-
-Established/related traffic is accepted, Web Server to Database TCP port 5432 is permitted, and unmatched forwarded traffic is dropped.
+Technical interpretation:
+Rule	Interpretation
+Input policy: ACCEPT	Traffic destined for the firewall is accepted by default.
+Forward policy: ACCEPT	The chain's default policy is ACCEPT.
+Established/related ACCEPT	Existing related connections are permitted.
+Web 10.10.20.10 → Database 10.10.30.10, TCP 5432 ACCEPT	This specific application traffic is permitted.
+Final DROP	All other forwarded traffic that reaches this rule is dropped.
+Output policy: ACCEPT	Traffic originating from the firewall is accepted by default.
+Important security observation: Although the forward-chain policy is ACCEPT, the final unconditional DROP rule effectively restricts unmatched forwarded traffic. The input and output chains remain permissive.
 
 Configuration Verified; Enforcement Not Fully Tested
 
