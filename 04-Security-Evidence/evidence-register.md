@@ -67,13 +67,28 @@ EV-04
 
 T01 / N04
 
-Web-server-to-database connectivity
+EV-04 — Network configuration review
 
-NetSim
+We have now verified:
 
-Gateway and IP reachability observations were obtained. Database TCP port 5432 was listening, but application-level TCP connectivity was not conclusively established.
+Component	Address	Gateway	Status
 
-Partially Verified
+Web Server	10.10.20.10/24	10.10.20.1	Verified
+Database Server	10.10.30.10/24	10.10.30.1	Verified
+Database TCP listener	Port 5432	—	Listening
+
+Database Server:~$ ip address show
+1: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP
+    link/ether 02:00:00:00:00:03 brd ff:ff:ff:ff:ff:ff
+    inet 10.10.30.10/24 scope global eth0
+    
+Database Server:~$ ip route show
+default via 10.10.30.1 dev eth0
+10.10.30.0/24 dev eth0 proto kernel scope link src 10.10.30.10
+
+Assessment conclusion:
+
+Both servers have correct interface and default-route configurations. The database listener is active. However, the Web-to-Database TCP connection remains inconclusive because Netcat produced no visible result.
 
 EV-05
 
