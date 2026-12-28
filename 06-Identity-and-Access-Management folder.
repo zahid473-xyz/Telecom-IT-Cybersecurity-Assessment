@@ -120,6 +120,109 @@ NIST SP 800-63B-4: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
 
 Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live administrator account configuration.
 
+
+8.2 IAM-02 – Password Security Assessment
+
+Assessment Objective
+
+Evaluate whether password security controls adequately protect student, staff and administrator accounts against password-based attacks.
+
+Security Requirements
+
+Enforce appropriate minimum password length.
+
+Prevent the use of commonly used and compromised passwords.
+
+Support long passwords and passphrases.
+
+Apply rate limiting against repeated failed login attempts.
+
+Avoid insecure password storage practices.
+
+Encourage the use of password managers.
+
+Assessment Scenario
+
+A simulated user account uses a weak, commonly predictable password. The assessment considers whether the authentication system has controls to prevent or reduce the risk associated with such passwords.
+
+Test Details
+
+Item
+
+Description
+
+Test ID
+
+IAM-02
+
+Assessment Area
+
+Password Security
+
+Asset
+
+Student, Staff and Administrator Accounts
+
+Control
+
+Password Policy and Authentication Protection
+
+Test Type
+
+Scenario-Based Security Control Review
+
+Expected Condition
+
+Appropriate password length, compromised-password screening and login protection
+
+Test Procedure
+
+Review the documented password policy.
+
+Examine minimum password length requirements.
+
+Check whether common and compromised passwords are rejected.
+
+Review whether repeated failed login attempts are rate-limited.
+
+Examine whether secure password storage is required.
+
+Compare the documented controls against recognised security guidance.
+
+Observed Scenario
+
+A simulated account uses a weak, predictable password. The presence or effectiveness of password screening and login rate limiting has not been independently verified.
+
+Potential Security Impact
+
+Weak passwords can increase the likelihood of successful password guessing, credential stuffing and unauthorised account access.
+
+Assessment Result: Password security controls require further verification.
+
+Recommendation
+
+Adopt a risk-based password policy aligned with current NIST guidance. Screen new passwords against common and compromised-password lists, support long passphrases, use secure password hashing, and implement login rate limiting.
+
+Evidence Status: Scenario-based assessment; no live passwords or production authentication system were tested.
+
+Reference Guidance
+
+NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025.
+
+Provides guidance on password length, blocklists of commonly used or compromised passwords, password managers and rate limiting.
+
+CISA, Use Strong Passwords.
+
+Provides practical guidance on creating and protecting strong passwords.
+
+Reference Links:
+
+NIST: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
+
+CISA: https://www.cisa.gov/secure-our-world/use-strong-passwords
+
+Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live password policy or authentication configuration.
+
 Assessment Objective
 
 Determine whether privileged administrator accounts are protected by multi-factor authentication.
