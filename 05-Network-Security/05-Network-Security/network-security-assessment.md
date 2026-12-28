@@ -216,21 +216,38 @@ Periodically review network access policies.
 
 10. Assessment Conclusion
 
-## 10. Assessment Conclusion
+The network security assessment was conducted using the NetSim browser-based network simulator to review the simulated enterprise IT infrastructure.
 
-The preliminary architecture review and selected technical verification activities were completed using the NetSim browser-based network simulator.
+The assessment confirmed the following configuration findings:
 
-The assessment verified:
+Firewall interfaces were configured with the intended IP addresses.
 
-- Firewall interface addressing and operational status.
-- Routing between the configured network segments.
-- IP forwarding functionality.
-- Presence of the intended firewall filtering rules.
-- Basic IP connectivity between the Web Server and Database Server.
-- Availability of the Database Server test listener on TCP port 5432.
+Four connected network routes were present in the firewall routing table.
 
-However, successful TCP application connectivity and effective restriction of unauthorised Student-to-Database access were not conclusively demonstrated.
+IPv4 forwarding was enabled.
 
-Additional testing is required for the remaining network access controls.
+Firewall forwarding rules included an explicit allowance for Web Server-to-Database Server TCP traffic on port 5432.
+
+A final drop rule was present to reject unmatched forwarded traffic.
+
+The Database Server had a TCP listener configured on port 5432.
+
+However, the assessment did not conclusively verify all expected network security controls:
+
+Student-to-Database connectivity and access restrictions remained inconclusive.
+
+Student-to-Administration access restrictions were not conclusively verified.
+
+Administration-to-Management connectivity could not be verified because Layer 2 communication was not established in the simulation.
+
+Web Server-to-Database TCP application connectivity was not conclusively demonstrated.
+
+Effective firewall rule enforcement was not fully tested.
+
+Overall Assessment
+
+The assessment verified important network configuration elements and identified areas requiring further technical validation. The presence of firewall rules and routing configuration provides evidence of intended security controls, but does not independently demonstrate their effective enforcement.
+
+Further testing in a fully functioning network environment is recommended before making definitive conclusions about network segmentation and access-control effectiveness.
 
 **Assessment Status:** Preliminary architecture review completed; selected technical configurations verified; security enforcement testing partially completed.
