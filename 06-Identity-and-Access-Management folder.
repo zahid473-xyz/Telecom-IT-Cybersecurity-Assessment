@@ -1,0 +1,103 @@
+T02 – Identity and Access Management Assessment
+
+1. Assessment Overview
+
+Project: Telecom & IT Infrastructure Cybersecurity Assessment
+
+Assessment ID: T02
+
+Assessment Area: Identity and Access Management (IAM)
+
+Environment: Simulated University IT Infrastructure
+
+Assessment Type: Identity, Authentication and Access Control Review
+
+2. Objective
+
+To assess the effectiveness of identity and access management controls in protecting user and administrator accounts, with particular focus on authentication security, multi-factor authentication, password protection and access privileges.
+
+3. Scope
+
+The assessment covers:
+
+Administrator accounts
+
+Student and staff user accounts
+
+Password security
+
+Multi-factor authentication (MFA)
+
+Authentication and account access controls
+
+User privileges and access permissions
+
+Account management practices
+
+4. Assessment Criteria
+
+Test ID
+
+Security Check
+
+Expected Secure Condition
+
+IAM-01
+
+Administrator MFA
+
+MFA enabled for privileged accounts
+
+IAM-02
+
+Password security
+
+Strong passwords and secure authentication practices enforced
+
+IAM-03
+
+User privileges
+
+Users receive only the access required for their responsibilities
+
+IAM-04
+
+Account management
+
+Unauthorised, inactive and unnecessary accounts are controlled
+
+IAM-05
+
+Authentication monitoring
+
+Suspicious login activity is recorded and investigated
+
+5. Assessment Method
+
+The assessment will use documented security scenarios, official technical guidance and available browser-based resources.
+
+The assessment process will include:
+
+Identify relevant user and administrator accounts.
+
+Review authentication security requirements.
+
+Examine MFA and password protection controls.
+
+Evaluate user privileges and access restrictions.
+
+Review authentication monitoring requirements.
+
+Record findings, supporting evidence and recommendations.
+
+6. Assessment Limitations
+
+This assessment is based on a simulated university IT environment and documented security scenarios.
+
+No access to a live university identity management system or production administrator accounts is assumed.
+
+Controls will be classified according to the evidence available. A documented security recommendation will not be treated as proof that a control has been implemented.
+
+7. Assessment Status
+
+Status: Assessment foundation prepared; technical evidence collection pending.
