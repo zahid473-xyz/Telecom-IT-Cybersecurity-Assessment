@@ -375,3 +375,16 @@ Reply Added when finished.
 3. FIDO Alliance – Passkeys
    https://fidoalliance.org/passkeys/
    
+### 8. Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-03-F01 | MFA enforcement for administrator accounts | Requirement reviewed; implementation not tested |
+| IAM-03-F02 | MFA for remote privileged access | Requirement reviewed; implementation not tested |
+| IAM-03-F03 | Phishing-resistant authentication | Recommended control reviewed; implementation not tested |
+| IAM-03-F04 | Secure MFA recovery procedures | Requirement reviewed; implementation not tested |
+| IAM-03-F05 | Authentication event logging and monitoring | Requirement reviewed; implementation not tested |
+
+**Overall result:** Documentary assessment completed. MFA deployment and enforcement could not be verified because no live authentication platform was available for testing.
+
+**Security recommendation:** Require phishing-resistant MFA for privileged accounts and remote administrative access wherever technically supported.
