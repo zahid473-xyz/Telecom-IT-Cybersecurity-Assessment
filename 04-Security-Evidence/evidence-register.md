@@ -99,6 +99,15 @@ NetSim
 
 Interpretation: IPv4 forwarding is enabled on the simulated firewall. This allows the system to route IPv4 packets between its network interfaces, subject to routing and firewall rules.
 
+EV-06 — Routing table verification
+Network	Interface	Gateway/interface IP
+Student 10.10.10.0/24	eth0	10.10.10.1
+Web Server 10.10.20.0/24	eth1	10.10.20.1
+Database 10.10.30.0/24	eth2	10.10.30.1
+Administration 10.10.40.0/24	eth3	10.10.40.1
+Four connected routes verified
+Technical interpretation: The firewall has connected routes for all four network segments. This confirms the routing configuration, but does not independently prove end-to-end connectivity between the networks.
+
 3. Evidence Recording Requirements
 
 Each evidence item should contain:
