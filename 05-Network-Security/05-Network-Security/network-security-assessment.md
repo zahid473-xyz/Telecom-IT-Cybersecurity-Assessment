@@ -156,13 +156,27 @@ N04 - EV-04
 | Firewall rule | `nft list ruleset` | Allow rule for TCP port 5432 present |
 | Connection tracking | `conntrack -L` | Multiple TCP NEW entries observed from 10.10.20.10 to 10.10.30.10:5432 |
 
-**Assessment:** IP connectivity and service availability were verified. Successful TCP application connectivity was not conclusively established.
+**Assessment:** "Basic IP connectivity and database service availability were observed. Successful TCP application connectivity was not conclusively established."
 
 ### 7.3 N05 – Firewall Forwarding and Routing Configuration
 
 N05 - EV-05 and EV-06
 
-| N05 | Unnecessary inter-network traffic | Firewall forwarding rules reviewed; IPv4 forwarding and four connected routes verified; final drop rule present | Configuration verified; enforcement not fully tested |
+Test ID
+
+Security Check
+
+Evidence / Observation
+
+Result
+
+N05
+
+Unnecessary inter-network traffic
+
+Firewall forwarding rules reviewed; IPv4 forwarding enabled; four connected routes observed; final drop rule present.
+
+Configuration verified; enforcement not fully tested.
 
 ### 7.4 Firewall Configuration Verification
 
@@ -178,6 +192,8 @@ N05 - EV-05 and EV-06
 | Web-to-database TCP 5432 allow rule | Present |
 | Final drop rule | Present |
 | Forward chain policy | ACCEPT |
+
+Supporting evidence: EV-05 – Firewall forwarding rules; EV-06 – IPv4 forwarding and firewall routing table.
 
 **Assessment:** Firewall addressing, routing and rule configuration were verified. The forward chain has an ACCEPT policy, with a final explicit DROP rule for unmatched traffic.
 
