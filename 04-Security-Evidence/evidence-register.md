@@ -92,9 +92,12 @@ T01 / N05
 
 IPv4 forwarding and routing configuration
 
+Firewall:~$ sysctl net.ipv4.ip_forward
+net.ipv4.ip_forward = 1
+
 NetSim
 
-IPv4 forwarding was enabled and four connected network routes were observed on the firewall.
+Interpretation: IPv4 forwarding is enabled on the simulated firewall. This allows the system to route IPv4 packets between its network interfaces, subject to routing and firewall rules.
 
 3. Evidence Recording Requirements
 
