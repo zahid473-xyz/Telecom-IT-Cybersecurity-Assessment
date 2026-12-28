@@ -39,13 +39,16 @@ EV-02
 
 T01 / N02
 
-Student-to-administration network access
+EV-02 — Firewall configuration review
 
-NetSim
+The forwarding chain contains:
 
-Student-to-administration connectivity was not conclusively established. Firewall forwarding rules include a final drop rule.
+1. established,related accept — permits established and related traffic.
+2. Web Server 10.10.20.10 to Database 10.10.30.10, TCP port 5432 — explicitly permitted.
+3. drop — drops all unmatched forwarded traffic reaching this rule.
 
-Inconclusive
+Important:
+The Student-to-Administration traffic does not match the specific Web-to-Database allow rule. The final DROP rule is therefore configured to drop that forwarded traffic, assuming it traverses this chain.
 
 EV-03 — Administration-to-management connectivity
 
