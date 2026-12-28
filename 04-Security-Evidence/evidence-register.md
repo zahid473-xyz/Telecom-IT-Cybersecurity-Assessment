@@ -24,13 +24,16 @@ EV-01
 
 T01 / N01
 
-Student network gateway connectivity
+EV-01 — Routing verification
 
-NetSim
+Parameter	Observed value
+Default gateway	10.10.10.1
+Interface	eth0
+Connected network	10.10.10.0/24
+Student PC IP	10.10.10.10
 
-One reply was observed from the student gateway. Direct student-to-database connectivity was not conclusively established.
-
-Inconclusive
+Technical interpretation: 
+The Student PC has a valid default route pointing to the expected firewall gateway. Its interface is UP, but gateway connectivity remains unverified because the ping produced no reply.
 
 EV-02
 
