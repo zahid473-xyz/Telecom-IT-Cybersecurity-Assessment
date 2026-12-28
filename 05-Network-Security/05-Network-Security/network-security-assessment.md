@@ -130,6 +130,8 @@ Environment: NetSim browser-based network simulation.
 
 **Objective:** Verify whether the Student PC can access the Database Server without authorisation.
 
+N01 - EV-01
+
 | Test | Command / Evidence | Observation |
 |---|---|---|
 | Student gateway | `ping 10.10.10.1` | One ping reply observed |
@@ -143,6 +145,8 @@ Environment: NetSim browser-based network simulation.
 
 **Objective:** Verify authorised application communication between the Web Server and Database Server.
 
+N04 - EV-04
+
 | Test | Command / Evidence | Observation |
 |---|---|---|
 | Web Server gateway | `ping 10.10.20.1` | Successful |
@@ -154,19 +158,22 @@ Environment: NetSim browser-based network simulation.
 
 **Assessment:** IP connectivity and service availability were verified. Successful TCP application connectivity was not conclusively established.
 
-### 7.3 N05 – Test ID	Assessment	Evidence / Observation	Result
+### 7.3 N05 – Firewall Forwarding and Routing Configuration
+
+N05 - EV-05 and EV-06
 
 | N05 | Unnecessary inter-network traffic | Firewall forwarding rules reviewed; IPv4 forwarding and four connected routes verified; final drop rule present | Configuration verified; enforcement not fully tested |
 
-### 7.3 Firewall Configuration Verification
+### 7.4 Firewall Configuration Verification
 
 | Verification | Observed Result |
 |---|---|
 | Firewall eth0 | 10.10.10.1/24 – UP |
 | Firewall eth1 | 10.10.20.1/24 – UP |
 | Firewall eth2 | 10.10.30.1/24 – UP |
+| Firewall eth3 | 10.10.40.1/24 – UP |
 | IP forwarding | Enabled (1) |
-| Firewall routing table | Three connected networks present |
+| Firewall routing table | Four connected networks present |
 | Established connection rule | Present |
 | Web-to-database TCP 5432 allow rule | Present |
 | Final drop rule | Present |
@@ -174,15 +181,29 @@ Environment: NetSim browser-based network simulation.
 
 **Assessment:** Firewall addressing, routing and rule configuration were verified. The forward chain has an ACCEPT policy, with a final explicit DROP rule for unmatched traffic.
 
-### 7.4 Overall Test Status
+### 7.5 Overall Test Status
 
 | Test ID | Result |
 |---|---|
 | N01 – Student-to-database access | Inconclusive |
-| N02 – Student-to-administration access | Not tested |
-| N03 – Administration-to-management access | Not tested |
+| N02 – Student-to-administration access | Inconclusive |
+| N03 – Administration-to-management access | Not verified |
 | N04 – Web-server-to-database access | Partially verified |
-| N05 – Unnecessary inter-network traffic | Not tested |
+| N05 – Unnecessary inter-network traffic | Configuration verified; enforcement not fully tested |
+
+Note: All results are from a simulated environment and do not represent production network testing.
+
+Assessment Notes:
+
+N01: Connectivity and access restriction could not be conclusively established.
+
+N02: The access test did not produce a conclusive result.
+
+N03: Layer 2 connectivity could not be established in the simulation.
+
+N04: IP connectivity and database service availability were observed, but TCP application connectivity was not conclusively demonstrated.
+
+N05: Firewall forwarding rules, IPv4 forwarding and routing configuration were observed. Effective enforcement was not fully tested.
 
 Note: All results are from a simulated environment and do not represent production network testing.
 
