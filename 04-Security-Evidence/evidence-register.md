@@ -75,6 +75,7 @@ T01 / N05
 Firewall forwarding configuration
 
 Technical interpretation:
+
 Rule	Interpretation
 Input policy: ACCEPT	Traffic destined for the firewall is accepted by default.
 Forward policy: ACCEPT	The chain's default policy is ACCEPT.
@@ -106,6 +107,7 @@ Web Server 10.10.20.0/24	eth1	10.10.20.1
 Database 10.10.30.0/24	eth2	10.10.30.1
 Administration 10.10.40.0/24	eth3	10.10.40.1
 Four connected routes verified
+
 Technical interpretation: The firewall has connected routes for all four network segments. This confirms the routing configuration, but does not independently prove end-to-end connectivity between the networks.
 
 3. Evidence Recording Requirements
