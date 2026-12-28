@@ -141,7 +141,93 @@ N01 - EV-01
 
 **Assessment:** Student-to-database access restriction remains unverified. The observed NEW connection state does not independently establish whether the connection was accepted or blocked.
 
-### 7.2 N04 – Web-Server-to-Database Access
+### 7.2 N02 – Student-to-Administration Access
+
+Objective: Assess whether the Student PC can access the Administration network without authorisation.
+
+N02 – EV-02
+
+Test
+
+Command / Evidence
+
+Observation
+
+Student-to-administration ICMP
+
+ping 10.10.40.10
+
+Command displayed no conclusive response.
+
+Firewall forwarding policy
+
+nft list ruleset
+
+Final DROP rule present in the forwarding chain.
+
+Connection tracking
+
+conntrack -L
+
+No conclusive Student-to-Administration connection result established.
+
+Assessment: 
+
+Student-to-Administration access restriction remains inconclusive. The firewall configuration suggests that unmatched forwarded traffic should be dropped, but effective enforcement was not demonstrated.
+
+### 7.3 N03 – Administration-to-Management Access
+
+Objective: Verify whether authorised communication between the Administration PC and Management PC can be established.
+
+N03 – EV-03
+
+Test
+
+Command / Evidence
+
+Observation
+
+Administration PC interface
+
+ip address show
+
+Interface UP with configured IP address 10.10.40.10/24.
+
+Management PC interface
+
+ip address show
+
+Interface UP with configured IP address 10.10.40.20/24.
+
+Switch port status
+
+NetSim Switch Inspector
+
+Connected ports reported UP.
+
+Switch MAC address table
+
+NetSim Switch Inspector
+
+MAC address table remained empty.
+
+Neighbour discovery
+
+ip neigh
+
+No neighbour entries observed.
+
+Administration-to-Management ICMP
+
+ping 10.10.40.20
+
+No conclusive response observed.
+
+Assessment: 
+
+Administration-to-Management connectivity could not be verified. Although both PCs had configured IP addresses and the switch ports were UP, Layer 2 connectivity was not established in the simulation.
+
+### 7.4 N04 – Web-Server-to-Database Access
 
 **Objective:** Verify authorised application communication between the Web Server and Database Server.
 
@@ -158,7 +244,7 @@ N04 - EV-04
 
 **Assessment:** "Basic IP connectivity and database service availability were observed. Successful TCP application connectivity was not conclusively established."
 
-### 7.3 N05 – Firewall Forwarding and Routing Configuration
+### 7.5 N05 – Firewall Forwarding and Routing Configuration
 
 N05 - EV-05 and EV-06
 
@@ -178,7 +264,7 @@ Firewall forwarding rules reviewed; IPv4 forwarding enabled; four connected rout
 
 Configuration verified; enforcement not fully tested.
 
-### 7.4 Firewall Configuration Verification
+### 7.6 Firewall Configuration Verification
 
 | Verification | Observed Result |
 |---|---|
@@ -197,7 +283,7 @@ Supporting evidence: EV-05 – Firewall forwarding rules; EV-06 – IPv4 forward
 
 **Assessment:** Firewall addressing, routing and rule configuration were verified. The forward chain has an ACCEPT policy, with a final explicit DROP rule for unmatched traffic.
 
-### 7.5 Overall Test Status
+### 7.7 Overall Test Status
 
 | Test ID | Result |
 |---|---|
@@ -220,8 +306,6 @@ N03: Layer 2 connectivity could not be established in the simulation.
 N04: IP connectivity and database service availability were observed, but TCP application connectivity was not conclusively demonstrated.
 
 N05: Firewall forwarding rules, IPv4 forwarding and routing configuration were observed. Effective enforcement was not fully tested.
-
-Note: All results are from a simulated environment and do not represent production network testing.
 
 8. Potential Security Risks
 
