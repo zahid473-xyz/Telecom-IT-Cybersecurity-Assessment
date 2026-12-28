@@ -319,3 +319,59 @@ Recommendation
 Enable MFA for all privileged accounts. Prefer phishing-resistant authentication methods where supported, and maintain secure recovery procedures.
 
 Evidence Status: Scenario-based evidence; live account configuration has not been independently tested.
+
+## 8.3 IAM-03 – Multi-Factor Authentication (MFA) Assessment
+
+### 1. Assessment Objective
+
+To evaluate the security importance of MFA for privileged accounts, particularly administrator accounts managing enterprise IT and telecom infrastructure.
+
+### 2. Scope
+
+The assessment covers:
+
+- Administrator account authentication.
+- MFA requirements for privileged access.
+- Risks associated with stolen or compromised passwords.
+- Authentication protection for remote administrative access.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-03-C01 | MFA should be required for administrator accounts. |
+| IAM-03-C02 | MFA should protect remote privileged access. |
+| IAM-03-C03 | MFA methods should resist phishing where feasible. |
+| IAM-03-C04 | Recovery and fallback procedures should be protected. |
+| IAM-03-C05 | Authentication events should be logged and monitored. |
+
+### 4. Assessment Method
+
+Review official security guidance and evaluate the expected security controls against the simulated enterprise environment.
+
+No live authentication platform is available for implementation testing.
+
+### 5. Expected Security Outcome
+
+MFA adds an additional authentication factor beyond a password. If a password is stolen, an attacker should still need the additional factor to authenticate.
+
+Phishing-resistant MFA, such as FIDO2 security keys or passkeys, provides stronger protection against credential phishing than password-only authentication.
+
+### 6. Assessment Limitation
+
+This is a documentary security assessment. Actual MFA deployment, configuration and enforcement have not been verified.
+Add this section without changing IAM-02.
+
+Reply Added when finished.
+
+### 7. Official References
+
+1. NIST SP 800-63B-4 – Authentication and Authenticator Management
+   https://pages.nist.gov/800-63-4/sp800-63b.html
+
+2. CISA – Implementing Phishing-Resistant MFA
+   https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa
+
+3. FIDO Alliance – Passkeys
+   https://fidoalliance.org/passkeys/
+   
