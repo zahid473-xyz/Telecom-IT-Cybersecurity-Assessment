@@ -168,6 +168,8 @@ This confirms the routing configuration, but does not independently prove end-to
 
 | EV-07 | IAM-02 | Password security control review | Official documentation / assessment review | Password policy requirements reviewed; actual system enforcement not tested | Documentary Review |
 
+| EV-08 | IAM-03 | MFA requirements and phishing-resistant authentication review | NIST, CISA and FIDO Alliance official documentation | MFA criteria reviewed; actual deployment and enforcement not tested | Documentary Review |
+
 Important: This is documentary evidence, not proof that a live system enforces the password controls.
 
 3. Evidence Recording Requirements
