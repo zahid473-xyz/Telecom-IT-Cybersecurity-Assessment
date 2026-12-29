@@ -613,3 +613,4 @@ This assessment uses a simulated environment and documented scenarios. No produc
 4. NIST SP 800-53 Rev. 5 – AC-6 Least Privilege
    https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
    
+| EV-11 | IAM-06 | Role-based access control and authorization review | OWASP Authorization Guidance and NIST SP 800-53 | Authorization requirements reviewed; live application access enforcement not fully tested | Documentary Review |
