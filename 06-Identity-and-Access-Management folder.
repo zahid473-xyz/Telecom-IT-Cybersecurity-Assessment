@@ -793,4 +793,69 @@ This is a documentary assessment. No live university portal or authenticated web
 
 **Security recommendation:** Use secure session cookies, regenerate session identifiers after authentication and privilege changes, enforce idle and absolute timeouts, and invalidate server-side sessions on logout.
 
+## 8.9 IAM-09 – Identity Recovery and Credential Reset Assessment
 
+### 1. Assessment Objective
+
+To evaluate security controls governing password resets, account recovery and replacement of lost or compromised authentication factors.
+
+### 2. Scope
+
+The assessment covers:
+
+- Password reset authorization.
+- Identity verification before account recovery.
+- Recovery of accounts protected by MFA.
+- Replacement of lost or compromised authenticators.
+- Protection against unauthorized account takeover.
+- Recovery event logging and user notifications.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-09-C01 | Password reset requests should require appropriate identity verification. |
+| IAM-09-C02 | Recovery mechanisms should resist unauthorized account takeover. |
+| IAM-09-C03 | Lost or compromised MFA authenticators should be securely replaced. |
+| IAM-09-C04 | Recovery credentials and reset tokens should be securely generated, time-limited and single-use. |
+| IAM-09-C05 | Account recovery events should be logged and users notified of significant changes. |
+
+### 4. Assessment Method
+
+Review official identity and authentication security guidance and evaluate account recovery requirements against the simulated university portal environment.
+
+Consider password reset requests, lost MFA devices, recovery tokens and administrator account recovery.
+
+### 5. Security Risks
+
+Weak account recovery controls may result in:
+
+- Unauthorized password changes.
+- Account takeover through compromised recovery channels.
+- Bypass of MFA protections.
+- Abuse of password reset tokens.
+- Loss of accountability for account recovery activities.
+
+### 6. Expected Security Outcome
+
+Account recovery should use reliable identity verification, secure and time-limited recovery mechanisms, protected MFA replacement procedures, and auditable records of recovery activities.
+
+### 7. Assessment Limitation
+
+This is a documentary assessment. No live identity provider or account recovery service is available to verify password reset workflows, recovery token security or MFA replacement procedures.
+
+### 8. Official References
+
+1. NIST SP 800-63B-4 – Authentication and Authenticator Management
+   https://pages.nist.gov/800-63-4/sp800-63b.html
+
+2. OWASP – Forgot Password Cheat Sheet
+   https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html
+
+3. OWASP – Multifactor Authentication Cheat Sheet
+   https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
+
+4. CISA – Implementing Phishing-Resistant MFA
+   https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa
+
+   
