@@ -861,4 +861,18 @@ This is a documentary assessment. No live identity provider or account recovery 
    Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
 EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-63B-4, OWASP Forgot Password and MFA Cheat Sheets, and CISA guidance	Account recovery requirements reviewed; live password reset, recovery token and MFA replacement controls not tested	Documentary Review
 
+### 9. Assessment Findings
+
+| Finding ID | Finding Description | Assessment Result |
+|---|---|---|
+| IAM-09-F01 | Identity verification before password reset | Requirements reviewed; live process not tested |
+| IAM-09-F02 | Recovery mechanism resistance to account takeover | Requirements reviewed; implementation not tested |
+| IAM-09-F03 | Secure replacement of lost or compromised MFA authenticators | Requirements reviewed; implementation not tested |
+| IAM-09-F04 | Secure, time-limited and single-use reset tokens | Requirements reviewed; implementation not tested |
+| IAM-09-F05 | Recovery event logging and user notification | Requirements reviewed; implementation not tested |
+
+**Overall Result:** Documentary assessment completed. Live account recovery workflows remain unverified.
+
+**Recommendation:** Implement verified recovery channels, single-use expiring reset tokens, secure MFA authenticator replacement, and recovery-event logging with user notifications.
+
 
