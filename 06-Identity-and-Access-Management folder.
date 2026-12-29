@@ -938,5 +938,10 @@ No live identity governance platform, user directory or enterprise access-review
    https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
 4. NIST SP 800-53 Rev. 5 – CA-7 Continuous Monitoring
-   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+   https://csrc.niEvidence ID	Assessment ID	
+
+Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
+EV-15	IAM-10	Identity governance and periodic access review assessment	NIST SP 800-53 Rev. 5, CIS Critical Security Controls v8.1	Access-review requirements examined; live user access reviews and remediation not tested
+
+
 
