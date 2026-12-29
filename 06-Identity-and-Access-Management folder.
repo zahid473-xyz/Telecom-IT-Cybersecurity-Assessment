@@ -532,3 +532,17 @@ This is a documentary security assessment. No live identity management platform 
    https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
    
 | EV-10 | IAM-05 | User account management and access lifecycle review | NIST SP 800-53, CIS Controls v8.1 and CISA official guidance | Account lifecycle requirements reviewed; actual account creation, modification and removal not tested | Documentary Review |
+
+### 9. Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-05-F01 | Authorization of new user accounts | Requirement reviewed; implementation not tested |
+| IAM-05-F02 | Approval of role and permission changes | Requirement reviewed; implementation not tested |
+| IAM-05-F03 | Timely account suspension and removal | Requirement reviewed; implementation not tested |
+| IAM-05-F04 | Dormant and inactive account management | Requirement reviewed; implementation not tested |
+| IAM-05-F05 | Periodic user account and access reviews | Requirement reviewed; implementation not tested |
+
+**Overall result:** Documentary assessment completed. Actual account lifecycle processes and access enforcement remain unverified.
+
+**Security recommendation:** Establish a formal joiner-mover-leaver process, maintain documented account ownership and approvals, promptly revoke unnecessary access, and conduct periodic account reviews.
