@@ -614,3 +614,17 @@ This assessment uses a simulated environment and documented scenarios. No produc
    https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
    
 | EV-11 | IAM-06 | Role-based access control and authorization review | OWASP Authorization Guidance and NIST SP 800-53 | Authorization requirements reviewed; live application access enforcement not fully tested | Documentary Review |
+
+### 9. Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-06-F01 | Role-Based Access Control (RBAC) | Requirement reviewed; implementation not tested |
+| IAM-06-F02 | Student access restricted to own academic records | Requirement reviewed; authorization enforcement not fully verified |
+| IAM-06-F03 | Administrator access restrictions | Requirement reviewed; implementation not tested |
+| IAM-06-F04 | Server-side authorization for protected requests | Requirement reviewed; implementation not tested |
+| IAM-06-F05 | Logging and monitoring of unauthorized access attempts | Requirement reviewed; implementation not tested |
+
+**Overall result:** Documentary assessment completed. Actual role assignments and authorization enforcement remain unverified.
+
+**Security recommendation:** Implement server-side, deny-by-default authorization checks for every protected resource and operation. Enforce record ownership and role permissions, and log denied access attempts for security monitoring
