@@ -450,4 +450,5 @@ This is a documentary security assessment. No live identity management platform 
 
 3. CISA – Cross-Sector Cybersecurity Performance Goals
    https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
-   
+  | EV-09 | IAM-04 | Privileged access management and least-privilege control review | NIST SP 800-53 and CISA official guidance | Privileged access requirements reviewed; actual account permissions and enforcement not tested | Documentary Review |
+  
