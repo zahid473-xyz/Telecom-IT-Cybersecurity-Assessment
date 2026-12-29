@@ -452,3 +452,16 @@ This is a documentary security assessment. No live identity management platform 
    https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
   | EV-09 | IAM-04 | Privileged access management and least-privilege control review | NIST SP 800-53 and CISA official guidance | Privileged access requirements reviewed; actual account permissions and enforcement not tested | Documentary Review |
   
+### 9. Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-04-F01 | Least-privilege access | Requirement reviewed; implementation not tested |
+| IAM-04-F02 | Separate administrator and standard accounts | Requirement reviewed; implementation not tested |
+| IAM-04-F03 | Restriction of privileged access | Requirement reviewed; implementation not tested |
+| IAM-04-F04 | Privileged activity logging and monitoring | Requirement reviewed; implementation not tested |
+| IAM-04-F05 | Periodic privileged access reviews | Requirement reviewed; implementation not tested |
+
+**Overall result:** Documentary assessment completed. Actual privileged account configurations, permissions and access enforcement remain unverified.
+
+**Security recommendation:** Implement role-based access control, dedicated administrator accounts, least-privilege permissions, privileged activity monitoring and periodic access reviews.
