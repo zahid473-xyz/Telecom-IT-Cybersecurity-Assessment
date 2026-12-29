@@ -465,3 +465,69 @@ This is a documentary security assessment. No live identity management platform 
 **Overall result:** Documentary assessment completed. Actual privileged account configurations, permissions and access enforcement remain unverified.
 
 **Security recommendation:** Implement role-based access control, dedicated administrator accounts, least-privilege permissions, privileged activity monitoring and periodic access reviews.
+
+## 8.5 IAM-05 – Account Management and Access Lifecycle Assessment
+
+### 1. Assessment Objective
+
+To evaluate the security controls governing user account creation, modification, review, suspension and removal throughout the account lifecycle.
+
+### 2. Scope
+
+The assessment covers:
+
+- User account creation and authorization.
+- Changes to user roles and permissions.
+- Account suspension and termination.
+- Dormant and inactive accounts.
+- Periodic account reviews.
+- Account ownership and accountability.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-05-C01 | New accounts should require documented authorization. |
+| IAM-05-C02 | Changes to user roles and permissions should be approved. |
+| IAM-05-C03 | Access should be removed promptly when no longer required. |
+| IAM-05-C04 | Dormant and inactive accounts should be identified and managed. |
+| IAM-05-C05 | User accounts and permissions should be reviewed periodically. |
+
+### 4. Assessment Method
+
+Review official security guidance and evaluate the required account lifecycle controls against the simulated enterprise IT environment.
+
+Consider the lifecycle of accounts used to access network infrastructure, servers, databases and administrative systems.
+
+### 5. Security Risks
+
+Weak account lifecycle management may result in:
+
+- Unauthorized access through unapproved accounts.
+- Excessive permissions following role changes.
+- Continued access after employment termination.
+- Misuse of dormant or abandoned accounts.
+- Reduced accountability for user activities.
+
+### 6. Expected Security Outcome
+
+Every account should have an authorized owner and defined purpose. Access should be granted according to job responsibilities, reviewed periodically, modified when responsibilities change, and revoked when no longer required.
+
+### 7. Assessment Limitation
+
+This is a documentary security assessment. No live identity management platform or account directory is available to verify account creation, modification, suspension or deletion.
+
+### 8. Official References
+
+1. NIST SP 800-53 Rev. 5 – Account Management (AC-2)
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+2. NIST SP 800-53 Rev. 5 – Access Enforcement (AC-3)
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+3. CIS Critical Security Controls v8.1 – Account Management
+   https://www.cisecurity.org/controls
+
+4. CISA – Cross-Sector Cybersecurity Performance Goals
+   https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+   
