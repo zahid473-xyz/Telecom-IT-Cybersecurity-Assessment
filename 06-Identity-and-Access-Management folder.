@@ -546,3 +546,70 @@ This is a documentary security assessment. No live identity management platform 
 **Overall result:** Documentary assessment completed. Actual account lifecycle processes and access enforcement remain unverified.
 
 **Security recommendation:** Establish a formal joiner-mover-leaver process, maintain documented account ownership and approvals, promptly revoke unnecessary access, and conduct periodic account reviews.
+
+## 8.6 IAM-06 – Access Control and Authorization Assessment
+
+### 1. Assessment Objective
+
+To evaluate access control and authorization mechanisms governing access to information systems, applications and sensitive data within the simulated university IT environment.
+
+### 2. Scope
+
+The assessment covers:
+
+- Role-Based Access Control (RBAC).
+- Student access to individual academic records.
+- Administrator access to privileged functions.
+- Authorization enforcement at application and server levels.
+- Prevention of unauthorized data access.
+- Access control logging and accountability.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-06-C01 | Access permissions should be assigned according to defined user roles. |
+| IAM-06-C02 | Students should access only their own authorized records. |
+| IAM-06-C03 | Administrative functions should be restricted to authorized administrators. |
+| IAM-06-C04 | Authorization should be enforced on the server side for every protected request. |
+| IAM-06-C05 | Unauthorized access attempts should be logged and reviewed. |
+
+### 4. Assessment Method
+
+Review access control requirements against the simulated university portal architecture.
+
+Consider student, administration and administrator roles, protected academic records, and restricted administrative functions.
+
+Use documented scenarios to evaluate expected authorization behaviour. Do not treat an HTTP 200 response alone as proof of authorization success.
+
+### 5. Security Risks
+
+Weak access control may result in:
+
+- Unauthorized disclosure of student records.
+- Modification of another student's academic information.
+- Unauthorized administrative operations.
+- Insecure Direct Object Reference (IDOR) vulnerabilities.
+- Privilege escalation and loss of accountability.
+
+### 6. Expected Security Outcome
+
+The application should enforce server-side authorization for every protected resource and operation. Access should be granted only when the authenticated user's role and resource ownership permit the requested action.
+
+### 7. Assessment Limitation
+
+This assessment uses a simulated environment and documented scenarios. No production university portal or live identity management system is available for testing. Actual authorization enforcement remains unverified unless supported by recorded test evidence.
+### 8. Official References
+
+1. OWASP – Authorization Cheat Sheet
+   https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+
+2. OWASP – Insecure Direct Object Reference Prevention
+   https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html
+
+3. NIST SP 800-53 Rev. 5 – AC-3 Access Enforcement
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+4. NIST SP 800-53 Rev. 5 – AC-6 Least Privilege
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+   
