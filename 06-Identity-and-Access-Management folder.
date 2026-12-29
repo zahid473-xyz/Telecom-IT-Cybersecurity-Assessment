@@ -779,4 +779,18 @@ This is a documentary assessment. No live university portal or authenticated web
 
 | EV-13 | IAM-08 | Session management and authenticated session security review | OWASP Session Management, OWASP ASVS and NIST official guidance | Session security requirements reviewed; live cookie settings, timeout and session invalidation not tested | Documentary Review |
 
+### 9. Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-08-F01 | Session expiration and idle timeout | Requirement reviewed; live timeout behaviour not tested |
+| IAM-08-F02 | Secure, HttpOnly and SameSite cookie attributes | Requirement reviewed; cookie configuration not tested |
+| IAM-08-F03 | Session ID regeneration after authentication | Requirement reviewed; implementation not tested |
+| IAM-08-F04 | Logout and server-side session invalidation | Requirement reviewed; implementation not tested |
+| IAM-08-F05 | Protection against session hijacking and fixation | Requirement reviewed; implementation not tested |
+
+**Overall result:** Documentary assessment completed. Actual session configuration, expiration behaviour and session invalidation remain unverified.
+
+**Security recommendation:** Use secure session cookies, regenerate session identifiers after authentication and privilege changes, enforce idle and absolute timeouts, and invalidate server-side sessions on logout.
+
 
