@@ -628,3 +628,71 @@ This assessment uses a simulated environment and documented scenarios. No produc
 **Overall result:** Documentary assessment completed. Actual role assignments and authorization enforcement remain unverified.
 
 **Security recommendation:** Implement server-side, deny-by-default authorization checks for every protected resource and operation. Enforce record ownership and role permissions, and log denied access attempts for security monitoring
+
+## 8.7 IAM-07 – Authentication Monitoring and Logging Assessment
+
+### 1. Assessment Objective
+
+To evaluate the security controls used to record, monitor and investigate authentication activities across the simulated enterprise IT environment.
+
+### 2. Scope
+
+The assessment covers:
+
+- Successful and failed login events.
+- Repeated authentication failures.
+- Unusual administrator login activity.
+- Authentication timestamps and source information.
+- Security alerting and incident escalation.
+- Log retention and protection.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-07-C01 | Successful and failed authentication events should be logged. |
+| IAM-07-C02 | Repeated failed login attempts should be detected and investigated. |
+| IAM-07-C03 | Unusual privileged account activity should be monitored. |
+| IAM-07-C04 | Authentication logs should contain sufficient information for investigation. |
+| IAM-07-C05 | Security alerts should be reviewed and escalated according to defined procedures. |
+
+### 4. Assessment Method
+
+Review authentication monitoring requirements against the simulated enterprise IT environment.
+
+Use documented security log scenarios to examine failed logins, successful logins from unrecognised devices, and unusual administrator activity.
+
+Evaluate whether the available evidence supports detection, investigation and escalation.
+
+### 5. Security Risks
+
+Insufficient authentication monitoring may result in:
+
+- Undetected password-guessing attempts.
+- Delayed identification of compromised accounts.
+- Unauthorized administrator access remaining unnoticed.
+- Inadequate investigation evidence.
+- Delayed incident response.
+
+### 6. Expected Security Outcome
+
+Authentication events should be centrally recorded, protected against unauthorized modification, monitored for suspicious patterns and investigated through a documented security incident process.
+
+### 7. Assessment Limitation
+
+This assessment uses documented scenarios and available simulated evidence. No production SIEM or live authentication logging platform is available to verify real-time detection, alert generation or incident escalation.
+
+### 8. Official References
+
+1. NIST SP 800-53 Rev. 5 – AU-2 Event Logging
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+2. NIST SP 800-53 Rev. 5 – AU-6 Audit Record Review, Analysis and Reporting
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+3. OWASP – Logging Cheat Sheet
+   https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+
+4. CISA – Best Practices for Event Logging and Threat Detection
+   https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection
+   
