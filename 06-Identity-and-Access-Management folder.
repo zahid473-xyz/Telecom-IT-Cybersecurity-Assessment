@@ -696,3 +696,5 @@ This assessment uses documented scenarios and available simulated evidence. No p
 4. CISA – Best Practices for Event Logging and Threat Detection
    https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection
    
+| EV-12 | IAM-07 | Authentication monitoring, event logging and threat detection review | NIST SP 800-53, OWASP and CISA official guidance | Authentication monitoring requirements reviewed; live logging, alert generation and detection not tested | Documentary Review |
+
