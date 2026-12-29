@@ -942,6 +942,18 @@ No live identity governance platform, user directory or enterprise access-review
 
 Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
 EV-15	IAM-10	Identity governance and periodic access review assessment	NIST SP 800-53 Rev. 5, CIS Critical Security Controls v8.1	Access-review requirements examined; live user access reviews and remediation not tested
+### 9. Assessment Findings
 
+| Finding ID | Finding Description | Assessment Result |
+|---|---|---|
+| IAM-10-F01 | Periodic review of standard user accounts | Requirements reviewed; actual review process not tested |
+| IAM-10-F02 | Review of privileged and administrator accounts | Requirements reviewed; actual review process not tested |
+| IAM-10-F03 | Alignment of assigned permissions with job responsibilities | Requirements reviewed; actual role assignments not verified |
+| IAM-10-F04 | Identification and removal of excessive privileges | Requirements reviewed; actual remediation not tested |
+| IAM-10-F05 | Documentation and approval of access reviews | Requirements reviewed; live approval records not available |
+
+**Overall Result:** Documentary assessment completed. Actual access-review execution and remediation remain unverified.
+
+**Recommendation:** Establish scheduled access reviews, prioritize privileged accounts, require documented approval, and track removal of unnecessary privileges to closure.
 
 
