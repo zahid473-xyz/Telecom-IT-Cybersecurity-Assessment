@@ -698,3 +698,18 @@ This assessment uses documented scenarios and available simulated evidence. No p
    
 | EV-12 | IAM-07 | Authentication monitoring, event logging and threat detection review | NIST SP 800-53, OWASP and CISA official guidance | Authentication monitoring requirements reviewed; live logging, alert generation and detection not tested | Documentary Review |
 
+### 9. Assessment Findings
+
+| ID | Assessment criterion | Evidence status |
+|---|---|---|
+| IAM-07-F01 | Successful and failed authentication logging | Requirement reviewed; live logging not tested |
+| IAM-07-F02 | Detection of repeated failed login attempts | Requirement reviewed; detection capability not tested |
+| IAM-07-F03 | Monitoring of unusual administrator activity | Requirement reviewed; monitoring not tested |
+| IAM-07-F04 | Authentication log completeness and protection | Requirement reviewed; implementation not tested |
+| IAM-07-F05 | Alert review and incident escalation | Requirement reviewed; operational process not tested |
+
+**Overall result:** Documentary assessment completed. Live authentication logging, alert generation, detection accuracy and incident escalation remain unverified.
+
+**Security recommendation:** Centralize authentication logs, establish alerts for repeated failures and unusual privileged activity, protect log integrity, and define documented investigation and escalation procedures.
+
+
