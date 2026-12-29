@@ -875,4 +875,68 @@ EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-
 
 **Recommendation:** Implement verified recovery channels, single-use expiring reset tokens, secure MFA authenticator replacement, and recovery-event logging with user notifications.
 
+## 8.10 IAM-10 – Identity Governance and Periodic Access Review Assessment
+
+### 1. Assessment Objective
+
+To evaluate whether user identities, assigned roles and access privileges are periodically reviewed, approved and adjusted according to business responsibilities and security requirements.
+
+### 2. Assessment Scope
+
+The assessment covers:
+
+- Periodic review of standard user accounts.
+- Review of privileged and administrator accounts.
+- Verification of role-based access assignments.
+- Identification of excessive or unnecessary privileges.
+- Review approval and accountability.
+- Documentation and remediation of access-review findings.
+
+### 3. Assessment Criteria
+
+| Criteria ID | Assessment Criteria |
+|---|---|
+| IAM-10-C01 | User access is reviewed at defined intervals. |
+| IAM-10-C02 | Privileged accounts receive appropriate access reviews. |
+| IAM-10-C03 | Assigned permissions match current job responsibilities. |
+| IAM-10-C04 | Unnecessary or excessive privileges are identified and removed. |
+| IAM-10-C05 | Access-review decisions, approvals and remediation actions are documented. |
+
+### 4. Assessment Method
+
+1. Review official identity governance and access-control guidance.
+2. Examine the simulated university IT environment and its defined user roles.
+3. Review hypothetical access-review records and approval requirements.
+4. Assess how excessive privileges and outdated access should be identified.
+5. Document assessment results and recommendations.
+
+### 5. Security Risks
+
+- Excessive user privileges.
+- Unauthorized access caused by outdated role assignments.
+- Unnecessary administrator access.
+- Failure to identify dormant or inappropriate accounts.
+- Lack of accountability for access-review decisions.
+
+### 6. Expected Outcome
+
+A documented assessment of access-review governance, privileged access oversight, role alignment and remediation procedures.
+
+### 7. Assessment Limitation
+
+No live identity governance platform, user directory or enterprise access-review records are available. Therefore, actual access-review execution and remediation cannot be verified.
+
+### 8. Official References
+
+1. NIST SP 800-53 Rev. 5 – AC-2 Account Management
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+2. CIS Critical Security Controls v8.1 – Control 5: Account Management
+   https://www.cisecurity.org/controls
+
+3. NIST SP 800-53 Rev. 5 – AC-6 Least Privilege
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+4. NIST SP 800-53 Rev. 5 – CA-7 Continuous Monitoring
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
