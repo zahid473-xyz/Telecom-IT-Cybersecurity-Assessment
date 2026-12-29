@@ -712,4 +712,69 @@ This assessment uses documented scenarios and available simulated evidence. No p
 
 **Security recommendation:** Centralize authentication logs, establish alerts for repeated failures and unusual privileged activity, protect log integrity, and define documented investigation and escalation procedures.
 
+## 8.8 IAM-08 – Session Management and Security Assessment
 
+### 1. Assessment Objective
+
+To evaluate the security controls governing authenticated user sessions and their protection against unauthorized access and session-based attacks.
+
+### 2. Scope
+
+The assessment covers:
+
+- Session creation and expiration.
+- Idle session timeout.
+- Secure session-cookie attributes.
+- Session ID regeneration after authentication.
+- Logout and session invalidation.
+- Protection against session hijacking and fixation.
+
+### 3. Assessment Criteria
+
+| ID | Assessment criterion |
+|---|---|
+| IAM-08-C01 | Sessions should expire after a defined period of inactivity. |
+| IAM-08-C02 | Session cookies should use appropriate Secure, HttpOnly and SameSite attributes. |
+| IAM-08-C03 | Session identifiers should be regenerated after authentication and privilege changes. |
+| IAM-08-C04 | Logout should invalidate the server-side session. |
+| IAM-08-C05 | Session identifiers should be protected against unauthorized disclosure and reuse. |
+
+### 4. Assessment Method
+
+Review official web application security guidance and evaluate session-management requirements against the simulated university portal environment.
+
+Assess expected behaviour for login, authenticated access, idle timeout, logout and session invalidation.
+
+### 5. Security Risks
+
+Weak session management may result in:
+
+- Unauthorized access through stolen session identifiers.
+- Session fixation attacks.
+- Continued access after logout.
+- Exposure of authenticated sessions on shared devices.
+- Account compromise through session hijacking.
+
+### 6. Expected Security Outcome
+
+Authenticated sessions should use unpredictable identifiers, secure cookie settings, appropriate expiration controls and reliable server-side invalidation at logout.
+
+### 7. Assessment Limitation
+
+This is a documentary assessment. No live university portal or authenticated web application is available to verify session-cookie configuration, timeout behaviour or session invalidation.
+
+### 8. Official References
+
+1. OWASP – Session Management Cheat Sheet
+   https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
+
+2. OWASP – Authentication Cheat Sheet
+   https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+
+3. OWASP Application Security Verification Standard (ASVS)
+   https://owasp.org/www-project-application-security-verification-standard/
+
+4. NIST SP 800-63B-4 – Authentication and Authenticator Management
+   https://pages.nist.gov/800-63-4/sp800-63b.html
+
+   
