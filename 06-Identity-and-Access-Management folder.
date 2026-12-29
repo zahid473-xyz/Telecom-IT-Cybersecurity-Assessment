@@ -777,4 +777,6 @@ This is a documentary assessment. No live university portal or authenticated web
 4. NIST SP 800-63B-4 – Authentication and Authenticator Management
    https://pages.nist.gov/800-63-4/sp800-63b.html
 
-   
+| EV-13 | IAM-08 | Session management and authenticated session security review | OWASP Session Management, OWASP ASVS and NIST official guidance | Session security requirements reviewed; live cookie settings, timeout and session invalidation not tested | Documentary Review |
+
+
