@@ -947,10 +947,12 @@ This assessment uses documented scenarios and available simulated evidence. No p
 
 4. CISA – Best Practices for Event Logging and Threat Detection
    https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection
-   
+
+### 9. Assessment Evidence
+
 | EV-12 | IAM-07 | Authentication monitoring, event logging and threat detection review | NIST SP 800-53, OWASP and CISA official guidance | Authentication monitoring requirements reviewed; live logging, alert generation and detection not tested | Documentary Review |
 
-### 9. Assessment Findings
+### 10. Assessment Findings
 
 | ID | Assessment criterion | Evidence status |
 |---|---|---|
@@ -960,9 +962,14 @@ This assessment uses documented scenarios and available simulated evidence. No p
 | IAM-07-F04 | Authentication log completeness and protection | Requirement reviewed; implementation not tested |
 | IAM-07-F05 | Alert review and incident escalation | Requirement reviewed; operational process not tested |
 
-**Overall result:** Documentary assessment completed. Live authentication logging, alert generation, detection accuracy and incident escalation remain unverified.
+** 11. Overall result:
 
-**Security recommendation:** Centralize authentication logs, establish alerts for repeated failures and unusual privileged activity, protect log integrity, and define documented investigation and escalation procedures.
+Documentary assessment completed. Live authentication logging, alert generation, detection accuracy and incident escalation remain unverified.
+
+** 12. Security recommendation:
+
+Centralize authentication logs, establish alerts for repeated failures and unusual privileged activity, protect log integrity, and define documented investigation and escalation procedures.
+
 
 ## 8.8 IAM-08 – Session Management and Security Assessment
 
