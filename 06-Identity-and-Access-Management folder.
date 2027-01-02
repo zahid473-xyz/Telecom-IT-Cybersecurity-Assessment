@@ -1126,10 +1126,12 @@ This is a documentary assessment. No live identity provider or account recovery 
 4. CISA – Implementing Phishing-Resistant MFA
    https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa
 
-   Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
+### 9. Assessment Evidence
+
+Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
 EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-63B-4, OWASP Forgot Password and MFA Cheat Sheets, and CISA guidance	Account recovery requirements reviewed; live password reset, recovery token and MFA replacement controls not tested	Documentary Review
 
-### 9. Assessment Findings
+### 10. Assessment Findings
 
 | Finding ID | Finding Description | Assessment Result |
 |---|---|---|
@@ -1139,9 +1141,14 @@ EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-
 | IAM-09-F04 | Secure, time-limited and single-use reset tokens | Requirements reviewed; implementation not tested |
 | IAM-09-F05 | Recovery event logging and user notification | Requirements reviewed; implementation not tested |
 
-**Overall Result:** Documentary assessment completed. Live account recovery workflows remain unverified.
+** 11. Overall Result:
 
-**Recommendation:** Implement verified recovery channels, single-use expiring reset tokens, secure MFA authenticator replacement, and recovery-event logging with user notifications.
+Documentary assessment completed. Live account recovery workflows remain unverified.
+
+** 12. Recommendation:
+
+Implement verified recovery channels, single-use expiring reset tokens, secure MFA authenticator replacement, and recovery-event logging with user notifications.
+
 
 ## 8.10 IAM-10 – Identity Governance and Periodic Access Review Assessment
 
