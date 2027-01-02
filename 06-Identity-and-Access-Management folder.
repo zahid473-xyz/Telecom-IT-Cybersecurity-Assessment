@@ -106,162 +106,33 @@ Status: Assessment foundation prepared; technical evidence collection pending.
 
 8.1 IAM-01 – Administrator Multi-Factor Authentication
 
-Reference Guidance
+1. Assessment Objective
 
-Assessment Objective
+To evaluate whether privileged administrator accounts are protected by multi-factor authentication (MFA) to reduce the risk of unauthorized access resulting from compromised passwords.
 
-Evaluate whether password security controls adequately protect student, staff and administrator accounts against password-based attacks.
+2. Security Requirement
 
-Security Requirements
+All privileged administrator accounts should use MFA. Phishing-resistant authentication methods should be preferred wherever technically supported.
 
-Enforce appropriate minimum password length.
+3. Assessment Scope
 
-Prevent the us of commonly used and compromised passwords.
+The assessment covers:
 
-Support long passwords and passphrases.
+Administrator account authentication.
 
-Apply rate limiting against repeated failed login attempts.
+MFA requirements for privileged access.
 
-Avoid insecure password storage practices.
+Protection against password-only account access.
 
-Encourage the use of password managers.
+Authentication security for administrative activities.
 
-Assessment Scenario
+4. Assessment Scenario
 
-A simulated user account uses a weak, commonly predictable password. The assessment considers whether the authentication system has controls to prevent or reduce the risk associated with such passwords.
+A simulated administrator account has password-based authentication enabled, but MFA is not configured.
 
-Test Details
+This scenario is used to evaluate the security risk associated with password-only authentication for privileged accounts.
 
-Item
-
-Description
-
-Test ID
-
-IAM-02
-
-Assessment Area
-
-Password Security
-
-Asset
-
-Student, Staff and Administrator Accounts
-
-Control
-
-Password Policy and Authentication Protection
-
-Test Type
-
-Scenario-Based Security Control Review
-
-Expected Condition
-
-Appropriate password length, compromised-password screening and login protection
-
-Test Procedure
-
-Review the documented password policy.
-
-Examine minimum password length requirements.
-
-Check whether common and compromised passwords are rejected.
-
-Review whether repeated failed login attempts are rate-limited.
-
-Examine whether secure password storage is required.
-
-Compare the documented controls against recognised security guidance.
-
-Observed Scenario
-
-A simulated account uses a weak, predictable password. The presence or effectiveness of password screening and login rate limiting has not been independently verified.
-
-Potential Security Impact
-
-Weak passwords can increase the likelihood of successful password guessing, credential stuffing and unauthorised account access.
-
-Assessment Result: Password security controls require further verification.
-
-Recommendation
-
-Adopt a risk-based password policy aligned with current NIST guidance. Screen new passwords against common and compromised-password lists, support long passphrases, use secure password hashing, and implement login rate limiting.
-
-
-CISA and MS-ISAC, Joint Cybersecurity Advisory – AA24-046A: Guidance recommends phishing-resistant MFA for privileged accounts and access to critical systems.
-
-NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025: Defines authentication factors and technical requirements for authenticators.
-
-Reference Links:
-
-CISA: https://www.cisa.gov/
-
-NIST SP 800-63B-4: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
-
-Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live administrator account configuration.
-
-
-8.2 IAM-02 – Password Security Assessment
-
-Evidence Status: Scenario-based assessment; no live passwords or production authentication system were tested.
-### Assessment Findings
-
-| ID | Assessment criterion | Evidence status |
-|---|---|---|
-| IAM-02-F01 | Password length requirements | Reference reviewed; implementation not tested |
-| IAM-02-F02 | Common and compromised password blocking | Reference reviewed; implementation not tested |
-| IAM-02-F03 | Password composition requirements | Reference reviewed; implementation not tested |
-| IAM-02-F04 | Periodic password changes | Reference reviewed; implementation not tested |
-| IAM-02-F05 | Support for long passwords | Reference reviewed; implementation not tested |
-
-### NIST Password Security Benchmark
-
-The assessment uses NIST SP 800-63B-4 as a reference benchmark.
-The administrator account relies on a single authentication factor. If its password is compromised, an attacker may be able to access the account without overcoming an additional authentication challenge.
-
-Key requirements include:
-
-1. Minimum 15-character passwords when passwords are used as a single authentication factor.
-2. Minimum 8 characters when passwords are used as part of multi-factor authentication.
-3. Block commonly used, expected and compromised passwords.
-4. Do not impose arbitrary character-composition rules.
-5. Do not require routine periodic password changes unless there is evidence of compromise.
-6. Permit password lengths of at least 64 characters.
-
-These requirements are used as assessment criteria. They do not establish that the simulated environment implements or enforces them.
-
-Reference Guidance
-
-NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025.
-
-Provides guidance on password length, blocklists of commonly used or compromised passwords, password managers and rate limiting.
-
-CISA, Use Strong Passwords.
-
-Provides practical guidance on creating and protecting strong passwords.
-
-Reference Links:
-
-NIST: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
-
-CISA: https://www.cisa.gov/secure-our-world/use-strong-passwords
-
-Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live password policy or authentication configuration.
-
-Assessment Objective
-
-Determine whether privileged administrator accounts are protected by multi-factor authentication.
-
-Security Requirement
-
-All privileged administrator accounts should use MFA to reduce the risk of unauthorised access resulting from compromised passwords.
-
-Assessment Scenario
-
-A simulated administrator account has password-based authentication enabled, but MFA is not enabled.
-
-Test Details
+5. Test Details
 
 Item
 
@@ -277,7 +148,7 @@ Authentication Security
 
 Asset
 
-Administrator Account
+Privileged Administrator Account
 
 Control
 
@@ -291,9 +162,9 @@ Expected Condition
 
 MFA enabled for privileged accounts
 
-Test Procedure
+6. Test Procedure
 
-Identify the privileged administrator account.
+Identify the privileged administrator account in the assessment scenario.
 
 Review the documented authentication configuration.
 
@@ -301,23 +172,70 @@ Determine whether password authentication is the only required factor.
 
 Check whether an additional authentication factor is configured.
 
-Compare the observed condition against the security requirement.
+Compare the observed scenario against the security requirement.
 
-Record the finding and supporting evidence.
+Record the assessment result and supporting evidence.
 
-Observed Scenario
+7. Observed Scenario
 
-Password authentication is enabled, but MFA is not configured for the administrator account.
+The supplied simulated scenario describes an administrator account protected by password authentication without an additional authentication factor.
 
-Security Finding
+No live administrator account or production authentication configuration was available for independent verification.
 
-Assessment Result: MFA control not satisfied in the supplied scenario.
+8. Security Finding
 
-Recommendation
+Finding ID: IAM-01-F01
 
-Enable MFA for all privileged accounts. Prefer phishing-resistant authentication methods where supported, and maintain secure recovery procedures.
+Finding: The simulated administrator account does not have MFA configured.
 
-Evidence Status: Scenario-based evidence; live account configuration has not been independently tested.
+Security concern: Password-only authentication increases the risk of unauthorized privileged access if administrator credentials are compromised.
+
+Evidence limitation: This finding is based on the supplied scenario, not an independently tested live account.
+
+9. Assessment Result
+
+Result: MFA control not satisfied in the supplied scenario.
+
+Verification status: Scenario-based assessment. Actual MFA deployment and enforcement remain unverified.
+
+10. Recommendation
+
+Enable MFA for all privileged administrator accounts.
+
+Prefer phishing-resistant methods, such as FIDO2 security keys or passkeys, where supported.
+
+Protect MFA enrollment and recovery procedures.
+
+Review privileged account authentication controls periodically.
+
+11. Official References
+
+NIST SP 800-63B-4 – Digital Identity Guidelines: Authentication and Authenticator Management (July 2025).
+https://pages.nist.gov/800-63-4/sp800-63b.html
+
+CISA – Implementing Phishing-Resistant MFA.
+https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa
+
+FIDO Alliance – Passkeys.
+https://fidoalliance.org/passkeys/
+
+12. Evidence Classification
+
+Evidence ID: EV-16
+
+Assessment ID: IAM-01
+
+Evidence Description: Administrator MFA security scenario and control review.
+
+Source / Reference: Supplied simulated scenario, NIST SP 800-63B-4 and CISA MFA guidance.
+
+Result / Limitation: MFA requirement reviewed; simulated password-only administrator scenario identified. Live account configuration and enforcement not tested.
+
+Evidence Type: Scenario-Based Documentary Review.
+
+
+8.2 IAM-02 – Password Security Assessment
+
 
 ## 8.3 IAM-03 – Multi-Factor Authentication (MFA) Assessment
 
