@@ -108,21 +108,6 @@ Status: Assessment foundation prepared; technical evidence collection pending.
 
 Reference Guidance
 
-CISA and MS-ISAC, Joint Cybersecurity Advisory – AA24-046A: Guidance recommends phishing-resistant MFA for privileged accounts and access to critical systems.
-
-NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025: Defines authentication factors and technical requirements for authenticators.
-
-Reference Links:
-
-CISA: https://www.cisa.gov/
-
-NIST SP 800-63B-4: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
-
-Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live administrator account configuration.
-
-
-8.2 IAM-02 – Password Security Assessment
-
 Assessment Objective
 
 Evaluate whether password security controls adequately protect student, staff and administrator accounts against password-based attacks.
@@ -131,7 +116,7 @@ Security Requirements
 
 Enforce appropriate minimum password length.
 
-Prevent the use of commonly used and compromised passwords.
+Prevent the us of commonly used and compromised passwords.
 
 Support long passwords and passphrases.
 
@@ -203,8 +188,23 @@ Recommendation
 
 Adopt a risk-based password policy aligned with current NIST guidance. Screen new passwords against common and compromised-password lists, support long passphrases, use secure password hashing, and implement login rate limiting.
 
-Evidence Status: Scenario-based assessment; no live passwords or production authentication system were tested.
 
+CISA and MS-ISAC, Joint Cybersecurity Advisory – AA24-046A: Guidance recommends phishing-resistant MFA for privileged accounts and access to critical systems.
+
+NIST Special Publication 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management, July 2025: Defines authentication factors and technical requirements for authenticators.
+
+Reference Links:
+
+CISA: https://www.cisa.gov/
+
+NIST SP 800-63B-4: https://csrc.nist.gov/pubs/sp/800/63/B/4/final
+
+Evidence Classification: Official security guidance supporting the assessment criteria; not evidence of a live administrator account configuration.
+
+
+8.2 IAM-02 – Password Security Assessment
+
+Evidence Status: Scenario-based assessment; no live passwords or production authentication system were tested.
 ### Assessment Findings
 
 | ID | Assessment criterion | Evidence status |
@@ -218,6 +218,7 @@ Evidence Status: Scenario-based assessment; no live passwords or production auth
 ### NIST Password Security Benchmark
 
 The assessment uses NIST SP 800-63B-4 as a reference benchmark.
+The administrator account relies on a single authentication factor. If its password is compromised, an attacker may be able to access the account without overcoming an additional authentication challenge.
 
 Key requirements include:
 
@@ -310,8 +311,6 @@ Password authentication is enabled, but MFA is not configured for the administra
 
 Security Finding
 
-The administrator account relies on a single authentication factor. If its password is compromised, an attacker may be able to access the account without overcoming an additional authentication challenge.
-
 Assessment Result: MFA control not satisfied in the supplied scenario.
 
 Recommendation
@@ -360,9 +359,6 @@ Phishing-resistant MFA, such as FIDO2 security keys or passkeys, provides strong
 ### 6. Assessment Limitation
 
 This is a documentary security assessment. Actual MFA deployment, configuration and enforcement have not been verified.
-Add this section without changing IAM-02.
-
-Reply Added when finished.
 
 ### 7. Official References
 
