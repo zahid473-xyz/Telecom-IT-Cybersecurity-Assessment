@@ -1141,11 +1141,11 @@ EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-
 | IAM-09-F04 | Secure, time-limited and single-use reset tokens | Requirements reviewed; implementation not tested |
 | IAM-09-F05 | Recovery event logging and user notification | Requirements reviewed; implementation not tested |
 
-** 11. Overall Result:
+### 11. Overall Result
 
 Documentary assessment completed. Live account recovery workflows remain unverified.
 
-** 12. Recommendation:
+### 12. Recommendation
 
 Implement verified recovery channels, single-use expiring reset tokens, secure MFA authenticator replacement, and recovery-event logging with user notifications.
 
@@ -1213,11 +1213,14 @@ No live identity governance platform, user directory or enterprise access-review
    https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
 4. NIST SP 800-53 Rev. 5 – CA-7 Continuous Monitoring
-   https://csrc.niEvidence ID	Assessment ID	
+   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+### 9. Assessment Evidence
 
 Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
-EV-15	IAM-10	Identity governance and periodic access review assessment	NIST SP 800-53 Rev. 5, CIS Critical Security Controls v8.1	Access-review requirements examined; live user access reviews and remediation not tested
-### 9. Assessment Findings
+EV-15	IAM-10	Identity governance and periodic access review assessment	NIST SP 800-53 Rev. 5, CIS Critical Security Controls v8.1	Access-review requirements examined; live user access reviews and remediation not tested	Documentary Review
+
+### 10. Assessment Findings
 
 | Finding ID | Finding Description | Assessment Result |
 |---|---|---|
@@ -1227,8 +1230,12 @@ EV-15	IAM-10	Identity governance and periodic access review assessment	NIST SP 8
 | IAM-10-F04 | Identification and removal of excessive privileges | Requirements reviewed; actual remediation not tested |
 | IAM-10-F05 | Documentation and approval of access reviews | Requirements reviewed; live approval records not available |
 
-**Overall Result:** Documentary assessment completed. Actual access-review execution and remediation remain unverified.
+### 11. Overall Assessment Result
 
-**Recommendation:** Establish scheduled access reviews, prioritize privileged accounts, require documented approval, and track removal of unnecessary privileges to closure.
+Documentary assessment completed. Actual access-review execution and remediation remain unverified.
+
+### 12. Security Recommendation
+
+Establish scheduled access reviews, prioritize privileged accounts, require documented approval, and track removal of unnecessary privileges to closure.
 
 
