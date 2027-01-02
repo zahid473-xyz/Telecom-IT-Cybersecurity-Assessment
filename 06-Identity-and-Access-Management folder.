@@ -844,6 +844,7 @@ The application should enforce server-side authorization for every protected res
 ### 7. Assessment Limitation
 
 This assessment uses a simulated environment and documented scenarios. No production university portal or live identity management system is available for testing. Actual authorization enforcement remains unverified unless supported by recorded test evidence.
+
 ### 8. Official References
 
 1. OWASP – Authorization Cheat Sheet
@@ -857,10 +858,12 @@ This assessment uses a simulated environment and documented scenarios. No produc
 
 4. NIST SP 800-53 Rev. 5 – AC-6 Least Privilege
    https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-   
+
+### 9. Assessment Evidence
+
 | EV-11 | IAM-06 | Role-based access control and authorization review | OWASP Authorization Guidance and NIST SP 800-53 | Authorization requirements reviewed; live application access enforcement not fully tested | Documentary Review |
 
-### 9. Assessment Findings
+### 10. Assessment Findings
 
 | ID | Assessment criterion | Evidence status |
 |---|---|---|
@@ -870,9 +873,13 @@ This assessment uses a simulated environment and documented scenarios. No produc
 | IAM-06-F04 | Server-side authorization for protected requests | Requirement reviewed; implementation not tested |
 | IAM-06-F05 | Logging and monitoring of unauthorized access attempts | Requirement reviewed; implementation not tested |
 
-**Overall result:** Documentary assessment completed. Actual role assignments and authorization enforcement remain unverified.
+** 11. Overall result:
 
-**Security recommendation:** Implement server-side, deny-by-default authorization checks for every protected resource and operation. Enforce record ownership and role permissions, and log denied access attempts for security monitoring
+Documentary assessment completed. Actual role assignments and authorization enforcement remain unverified.
+
+** 12. Security recommendation:
+
+Implement server-side, deny-by-default authorization checks for every protected resource and operation. Enforce record ownership and role permissions, and log denied access attempts for security monitoring
 
 ## 8.7 IAM-07 – Authentication Monitoring and Logging Assessment
 
