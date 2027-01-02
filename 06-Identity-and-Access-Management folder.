@@ -236,6 +236,199 @@ Evidence Type: Scenario-Based Documentary Review.
 
 8.2 IAM-02 – Password Security Assessment
 
+1. Assessment Objective
+
+To evaluate password security requirements and assess how password-related controls can protect student, staff and administrator accounts against password-based attacks.
+
+2. Security Requirements
+
+The assessment considers the following requirements:
+
+Enforce appropriate minimum password length.
+
+Block commonly used, expected and compromised passwords.
+
+Support long passwords and passphrases.
+
+Avoid arbitrary password composition requirements.
+
+Avoid routine password changes unless compromise is suspected or confirmed.
+
+Apply appropriate rate limiting against repeated failed authentication attempts.
+
+Protect stored passwords using secure password-hashing mechanisms.
+
+3. Assessment Scenario
+
+A simulated user account uses a weak and predictable password.
+
+The assessment examines the security requirements that an authentication system should enforce to prevent or reduce risks associated with weak and compromised passwords.
+
+4. Test Details
+
+Item
+
+Description
+
+Test ID
+
+IAM-02
+
+Assessment Area
+
+Password Security
+
+Asset
+
+Student, Staff and Administrator Accounts
+
+Control
+
+Password Policy and Authentication Protection
+
+Test Type
+
+Scenario-Based Security Control Review
+
+Expected Condition
+
+Appropriate password length, compromised-password screening and login protection
+
+5. Test Procedure
+
+Review the documented password security requirements.
+
+Examine minimum password length recommendations.
+
+Check requirements for blocking commonly used and compromised passwords.
+
+Review password composition requirements.
+
+Examine requirements for supporting long passwords.
+
+Review password storage and hashing requirements.
+
+Examine rate-limiting requirements for repeated failed login attempts.
+
+Compare the requirements against recognised security guidance.
+
+Record findings and evidence limitations.
+
+6. Observed Scenario
+
+The assessment scenario describes a simulated account using a weak and predictable password.
+
+The presence and effectiveness of password screening, password storage protection and login rate limiting have not been independently verified.
+
+7. Potential Security Impact
+
+Weak password controls may increase the likelihood of:
+
+Password guessing attacks.
+
+Credential stuffing.
+
+Unauthorized account access.
+
+Compromise of privileged accounts.
+
+Unauthorized access to sensitive information.
+
+8. Assessment Result
+
+Result: Password security requirements reviewed; implementation requires further verification.
+
+Verification status: Documentary and scenario-based assessment. No live passwords or production authentication system were tested.
+
+9. Recommendation
+
+Adopt a password policy aligned with current NIST guidance.
+
+Screen new passwords against commonly used and compromised-password lists, support long passwords and passphrases, use secure password hashing, and implement appropriate login rate limiting.
+
+10. Official References
+
+NIST SP 800-63B-4 – Digital Identity Guidelines: Authentication and Authenticator Management (July 2025).
+https://pages.nist.gov/800-63-4/sp800-63b.html
+
+CISA – Use Strong Passwords.
+https://www.cisa.gov/secure-our-world/use-strong-passwords
+
+OWASP – Password Storage Cheat Sheet.
+https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+
+11. NIST Password Security Benchmark
+
+The assessment uses NIST SP 800-63B-4 as its password security reference.
+
+Key requirements include:
+
+Minimum 15-character passwords when passwords are used as a single authentication factor.
+
+Minimum 8 characters when passwords are used as part of multi-factor authentication.
+
+Block commonly used, expected and compromised passwords.
+
+Do not impose arbitrary character-composition rules.
+
+Do not require routine periodic password changes unless there is evidence of compromise.
+
+Permit password lengths of at least 64 characters.
+
+These requirements are assessment benchmarks. They do not establish that the simulated environment implements or enforces them.
+
+12. Assessment Findings
+
+Finding ID
+
+Assessment Criterion
+
+Evidence Status
+
+IAM-02-F01
+
+Password length requirements
+
+Reference reviewed; implementation not tested
+
+IAM-02-F02
+
+Common and compromised password blocking
+
+Reference reviewed; implementation not tested
+
+IAM-02-F03
+
+Password composition requirements
+
+Reference reviewed; implementation not tested
+
+IAM-02-F04
+
+Periodic password changes
+
+Reference reviewed; implementation not tested
+
+IAM-02-F05
+
+Support for long passwords
+
+Reference reviewed; implementation not tested
+
+13. Evidence Classification
+
+Evidence ID: EV-07
+
+Assessment ID: IAM-02
+
+Evidence Description: Password security requirements and NIST benchmark review.
+
+Source / Reference: NIST SP 800-63B-4, CISA and OWASP official guidance.
+
+Result / Limitation: Password security requirements reviewed; actual password policy, password storage and authentication enforcement not tested.
+
+Evidence Type: Documentary Review.
+
 
 ## 8.3 IAM-03 – Multi-Factor Authentication (MFA) Assessment
 
