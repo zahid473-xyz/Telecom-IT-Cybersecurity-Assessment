@@ -773,9 +773,11 @@ This is a documentary security assessment. No live identity management platform 
 4. CISA – Cross-Sector Cybersecurity Performance Goals
    https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
    
+### 9. Assessment Evidence
+
 | EV-10 | IAM-05 | User account management and access lifecycle review | NIST SP 800-53, CIS Controls v8.1 and CISA official guidance | Account lifecycle requirements reviewed; actual account creation, modification and removal not tested | Documentary Review |
 
-### 9. Assessment Findings
+### 10. Assessment Findings
 
 | ID | Assessment criterion | Evidence status |
 |---|---|---|
@@ -785,14 +787,15 @@ This is a documentary security assessment. No live identity management platform 
 | IAM-05-F04 | Dormant and inactive account management | Requirement reviewed; implementation not tested |
 | IAM-05-F05 | Periodic user account and access reviews | Requirement reviewed; implementation not tested |
 
-**Overall result:** Documentary assessment completed. Actual account lifecycle processes and access enforcement remain unverified.
+### 11. Overall result:** Documentary assessment completed. Actual account lifecycle processes and access enforcement remain unverified.
 
-**Security recommendation:** Establish a formal joiner-mover-leaver process, maintain documented account ownership and approvals, promptly revoke unnecessary access, and conduct periodic account reviews.
+### 12. Security recommendation:** Establish a formal joiner-mover-leaver process, maintain documented account ownership and approvals, promptly revoke unnecessary access, and conduct periodic account reviews.
+
 
 ## 8.6 IAM-06 – Access Control and Authorization Assessment
 
 ### 1. Assessment Objective
-
+ 
 To evaluate access control and authorization mechanisms governing access to information systems, applications and sensitive data within the simulated university IT environment.
 
 ### 2. Scope
