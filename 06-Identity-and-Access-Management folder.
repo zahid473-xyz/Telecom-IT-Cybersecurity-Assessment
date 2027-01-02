@@ -430,71 +430,123 @@ Result / Limitation: Password security requirements reviewed; actual password po
 Evidence Type: Documentary Review.
 
 
-## 8.3 IAM-03 – Multi-Factor Authentication (MFA) Assessment
+8.3 IAM-03 – Multi-Factor Authentication (MFA) Assessment
 
-### 1. Assessment Objective
+1. Assessment Objective
 
-To evaluate the security importance of MFA for privileged accounts, particularly administrator accounts managing enterprise IT and telecom infrastructure.
+To evaluate MFA requirements for user authentication across the simulated university IT environment, with emphasis on reducing unauthorized access resulting from compromised credentials.
 
-### 2. Scope
+2. Assessment Scope
 
 The assessment covers:
 
-- Administrator account authentication.
-- MFA requirements for privileged access.
-- Risks associated with stolen or compromised passwords.
-- Authentication protection for remote administrative access.
+MFA requirements for student, staff and administrator accounts.
 
-### 3. Assessment Criteria
+Authentication protection for remote access.
 
-| ID | Assessment criterion |
-|---|---|
-| IAM-03-C01 | MFA should be required for administrator accounts. |
-| IAM-03-C02 | MFA should protect remote privileged access. |
-| IAM-03-C03 | MFA methods should resist phishing where feasible. |
-| IAM-03-C04 | Recovery and fallback procedures should be protected. |
-| IAM-03-C05 | Authentication events should be logged and monitored. |
+Phishing-resistant authentication methods.
 
-### 4. Assessment Method
+MFA enrollment, recovery and fallback procedures.
 
-Review official security guidance and evaluate the expected security controls against the simulated enterprise environment.
+Authentication event logging and monitoring requirements.
+
+3. Assessment Criteria
+
+ID
+
+Assessment criterion
+
+IAM-03-C01
+
+MFA should be applied to accounts according to their access risk and sensitivity.
+
+IAM-03-C02
+
+MFA should protect remote access to sensitive systems and administrative services.
+
+IAM-03-C03
+
+Phishing-resistant authentication should be preferred for privileged and high-risk access.
+
+IAM-03-C04
+
+MFA enrollment, recovery and fallback procedures should be securely controlled.
+
+IAM-03-C05
+
+MFA-related authentication events should be logged and monitored.
+
+4. Assessment Method
+
+Review official security guidance and evaluate MFA requirements against the simulated university IT environment.
+
+Consider student, staff and administrator authentication, remote access, authenticator recovery and monitoring requirements.
 
 No live authentication platform is available for implementation testing.
 
-### 5. Expected Security Outcome
+5. Expected Security Outcome
 
-MFA adds an additional authentication factor beyond a password. If a password is stolen, an attacker should still need the additional factor to authenticate.
+MFA requires users to authenticate using more than one distinct authentication factor. It provides additional protection if a password is compromised.
 
-Phishing-resistant MFA, such as FIDO2 security keys or passkeys, provides stronger protection against credential phishing than password-only authentication.
+Phishing-resistant methods, such as FIDO2 security keys and appropriately implemented passkeys, should be preferred for privileged and other high-risk access.
 
-### 6. Assessment Limitation
+6. Assessment Limitation
 
-This is a documentary security assessment. Actual MFA deployment, configuration and enforcement have not been verified.
+This is a documentary assessment. No live identity provider or authentication platform is available to verify MFA enrollment, enforcement, recovery or authentication monitoring.
 
-### 7. Official References
+7. Official References
 
-1. NIST SP 800-63B-4 – Authentication and Authenticator Management
-   https://pages.nist.gov/800-63-4/sp800-63b.html
+NIST SP 800-63B-4 – Authentication and Authenticator Management.
+https://pages.nist.gov/800-63-4/sp800-63b.html
 
-2. CISA – Implementing Phishing-Resistant MFA
-   https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa
+CISA – Implementing Phishing-Resistant MFA.
+https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-mfa
 
-3. FIDO Alliance – Passkeys
-   https://fidoalliance.org/passkeys/
-   
-### 8. Assessment Findings
+FIDO Alliance – Passkeys.
+https://fidoalliance.org/passkeys/
 
-| ID | Assessment criterion | Evidence status |
-|---|---|---|
-| IAM-03-F01 | MFA enforcement for administrator accounts | Requirement reviewed; implementation not tested |
-| IAM-03-F02 | MFA for remote privileged access | Requirement reviewed; implementation not tested |
-| IAM-03-F03 | Phishing-resistant authentication | Recommended control reviewed; implementation not tested |
-| IAM-03-F04 | Secure MFA recovery procedures | Requirement reviewed; implementation not tested |
-| IAM-03-F05 | Authentication event logging and monitoring | Requirement reviewed; implementation not tested |
+8. Assessment Findings
 
-**Overall result:** Documentary assessment completed. MFA deployment and enforcement could not be verified because no live authentication platform was available for testing.
+Finding ID
 
-**Security recommendation:** Require phishing-resistant MFA for privileged accounts and remote administrative access wherever technically supported.
+Assessment criterion
+
+Evidence status
+
+IAM-03-F01
+
+Risk-based MFA requirements for user accounts
+
+Requirement reviewed; implementation not tested
+
+IAM-03-F02
+
+MFA for remote access to sensitive systems
+
+Requirement reviewed; implementation not tested
+
+IAM-03-F03
+
+Phishing-resistant authentication
+
+Recommended control reviewed; implementation not tested
+
+IAM-03-F04
+
+Secure MFA enrollment and recovery
+
+Requirement reviewed; implementation not tested
+
+IAM-03-F05
+
+MFA authentication event logging and monitoring
+
+Requirement reviewed; implementation not tested
+
+Overall Result: Documentary assessment completed. Actual MFA deployment, enforcement and recovery controls remain unverified.
+
+Security Recommendation: Establish risk-based MFA requirements across user accounts, prioritize privileged and remote access, prefer phishing-resistant methods, and protect enrollment and recovery procedures.
+
 
 ## 8.4 IAM-04 – Privileged Access Management (PAM) Assessment
 
