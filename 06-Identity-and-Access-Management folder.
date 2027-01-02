@@ -1036,9 +1036,11 @@ This is a documentary assessment. No live university portal or authenticated web
 4. NIST SP 800-63B-4 – Authentication and Authenticator Management
    https://pages.nist.gov/800-63-4/sp800-63b.html
 
+### 9. Assessment Evidence
+
 | EV-13 | IAM-08 | Session management and authenticated session security review | OWASP Session Management, OWASP ASVS and NIST official guidance | Session security requirements reviewed; live cookie settings, timeout and session invalidation not tested | Documentary Review |
 
-### 9. Assessment Findings
+### 10. Assessment Findings
 
 | ID | Assessment criterion | Evidence status |
 |---|---|---|
@@ -1048,9 +1050,16 @@ This is a documentary assessment. No live university portal or authenticated web
 | IAM-08-F04 | Logout and server-side session invalidation | Requirement reviewed; implementation not tested |
 | IAM-08-F05 | Protection against session hijacking and fixation | Requirement reviewed; implementation not tested |
 
-**Overall result:** Documentary assessment completed. Actual session configuration, expiration behaviour and session invalidation remain unverified.
+** 11. Overall result:
 
-**Security recommendation:** Use secure session cookies, regenerate session identifiers after authentication and privilege changes, enforce idle and absolute timeouts, and invalidate server-side sessions on logout.
+Documentary assessment completed. Actual session configuration, expiration behaviour and session invalidation remain unverified.
+
+** 12. Security recommendation:
+
+Use secure session cookies, regenerate session identifiers after authentication and privilege changes, enforce idle and absolute timeouts, and invalidate server-side sessions on logout.
+
+Technical note: Keep the distinction between cookie attributes and server-side session controls. Secure, HttpOnly and SameSite are cookie attributes; logout invalidation must also be enforced server-side.
+
 
 ## 8.9 IAM-09 – Identity Recovery and Credential Reset Assessment
 
