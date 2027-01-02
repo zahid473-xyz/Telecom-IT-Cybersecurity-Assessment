@@ -548,82 +548,165 @@ Overall Result: Documentary assessment completed. Actual MFA deployment, enforce
 Security Recommendation: Establish risk-based MFA requirements across user accounts, prioritize privileged and remote access, prefer phishing-resistant methods, and protect enrollment and recovery procedures.
 
 
-## 8.4 IAM-04 – Privileged Access Management (PAM) Assessment
+8.4 IAM-04 – Privileged Access Management (PAM) Assessment
 
-### 1. Assessment Objective
+1. Assessment Objective
 
-To evaluate controls governing privileged accounts and administrative access within the simulated enterprise IT infrastructure.
+To evaluate controls governing privileged accounts and administrative access within the simulated enterprise IT infrastructure, with emphasis on restricting, monitoring and reviewing elevated privileges.
 
-### 2. Scope
+2. Assessment Scope
 
 The assessment covers:
 
-- Administrator and standard user accounts.
-- Least-privilege access.
-- Separation of administrative and normal user activities.
-- Privileged account restrictions.
-- Administrative activity logging.
-- Periodic privileged access reviews.
+Administrator and standard user accounts.
 
-### 3. Assessment Criteria
+Least-privilege access.
 
-| ID | Assessment criterion |
-|---|---|
-| IAM-04-C01 | Users should receive only the permissions required for their responsibilities. |
-| IAM-04-C02 | Administrator accounts should be separate from standard user accounts. |
-| IAM-04-C03 | Privileged access should be restricted to authorized personnel. |
-| IAM-04-C04 | Privileged activities should be logged and monitored. |
-| IAM-04-C05 | Privileged permissions should be reviewed periodically. |
+Separation of administrative and normal user activities.
 
-### 4. Assessment Method
+Authorization and restriction of privileged access.
 
-Review official security guidance and evaluate the required privileged access controls against the simulated enterprise environment.
+Monitoring and logging of administrative activities.
 
-The assessment considers the security requirements of administrator access to network devices, servers, databases and IT infrastructure management systems.
+Periodic privileged account and permission reviews.
 
-### 5. Security Risks
+3. Assessment Criteria
+
+ID
+
+Assessment criterion
+
+IAM-04-C01
+
+Privileged permissions should follow the principle of least privilege.
+
+IAM-04-C02
+
+Administrative accounts should be separated from standard user accounts where appropriate.
+
+IAM-04-C03
+
+Privileged access should be authorized and restricted to designated personnel.
+
+IAM-04-C04
+
+Privileged activities should be logged and monitored.
+
+IAM-04-C05
+
+Privileged accounts and assigned permissions should be reviewed periodically.
+
+4. Assessment Method
+
+Review official security guidance and evaluate privileged access management requirements against the simulated enterprise environment.
+
+Consider administrator access to:
+
+Network devices and infrastructure.
+
+Servers and databases.
+
+IT management systems.
+
+Sensitive configuration and administrative functions.
+
+Evaluate the expected controls for account separation, authorization, least privilege, monitoring and periodic reviews.
+
+5. Security Risks
 
 Inadequate privileged access management may result in:
 
-- Unauthorized system configuration changes.
-- Excessive access to sensitive information.
-- Misuse of administrator privileges.
-- Increased impact from compromised administrator credentials.
-- Reduced accountability for administrative activities.
+Unauthorized system configuration changes.
 
-### 6. Expected Security Outcome
+Excessive access to sensitive information.
 
-Privileged access should follow least-privilege principles, use dedicated administrative accounts, require strong authentication, and maintain auditable records of administrative activities.
+Misuse of administrator privileges.
 
-### 7. Assessment Limitation
+Increased impact from compromised administrator credentials.
 
-This is a documentary security assessment. No live identity management platform or privileged access management system is available to verify actual account permissions, administrative activity or access enforcement.
+Unauthorized changes to network and server infrastructure.
 
-### 8. Official References
+Reduced accountability for administrative activities.
 
-1. NIST SP 800-53 Rev. 5 – Security and Privacy Controls
-   https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+6. Expected Security Outcome
 
-2. NIST SP 800-53 AC-6 – Least Privilege
-   https://csrc.nist.gov/projects/risk-management/sp800-53-controls/release-search
+Privileged access should be limited to authorized personnel and follow least-privilege principles.
 
-3. CISA – Cross-Sector Cybersecurity Performance Goals
-   https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
-  | EV-09 | IAM-04 | Privileged access management and least-privilege control review | NIST SP 800-53 and CISA official guidance | Privileged access requirements reviewed; actual account permissions and enforcement not tested | Documentary Review |
-  
-### 9. Assessment Findings
+Administrative activities should use appropriately controlled accounts, strong authentication, documented authorization and auditable monitoring.
 
-| ID | Assessment criterion | Evidence status |
-|---|---|---|
-| IAM-04-F01 | Least-privilege access | Requirement reviewed; implementation not tested |
-| IAM-04-F02 | Separate administrator and standard accounts | Requirement reviewed; implementation not tested |
-| IAM-04-F03 | Restriction of privileged access | Requirement reviewed; implementation not tested |
-| IAM-04-F04 | Privileged activity logging and monitoring | Requirement reviewed; implementation not tested |
-| IAM-04-F05 | Periodic privileged access reviews | Requirement reviewed; implementation not tested |
+Privileged permissions should be reviewed periodically and unnecessary access removed.
 
-**Overall result:** Documentary assessment completed. Actual privileged account configurations, permissions and access enforcement remain unverified.
+7. Assessment Limitation
 
-**Security recommendation:** Implement role-based access control, dedicated administrator accounts, least-privilege permissions, privileged activity monitoring and periodic access reviews.
+This is a documentary security assessment. No live identity management platform or privileged access management system is available to verify actual account permissions, privileged sessions, administrative activity or access enforcement.
+
+8. Official References
+
+NIST SP 800-53 Rev. 5 – Security and Privacy Controls.
+https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+NIST SP 800-53 – AC-2 Account Management and AC-6 Least Privilege.
+https://csrc.nist.gov/projects/risk-management/sp800-53-controls/release-search
+
+CISA – Cross-Sector Cybersecurity Performance Goals.
+https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+
+9. Assessment Findings
+
+Finding ID
+
+Assessment criterion
+
+Evidence status
+
+IAM-04-F01
+
+Least-privilege access
+
+Requirement reviewed; implementation not tested
+
+IAM-04-F02
+
+Separation of administrator and standard accounts
+
+Requirement reviewed; implementation not tested
+
+IAM-04-F03
+
+Authorization and restriction of privileged access
+
+Requirement reviewed; implementation not tested
+
+IAM-04-F04
+
+Privileged activity logging and monitoring
+
+Requirement reviewed; implementation not tested
+
+IAM-04-F05
+
+Periodic privileged access reviews
+
+Requirement reviewed; implementation not tested
+
+Overall Result: Documentary assessment completed. Actual privileged account configurations, permissions, administrative activity and access enforcement remain unverified.
+
+Security Recommendation: Implement role-based access control, dedicated administrator accounts, least-privilege permissions, documented authorization, privileged activity monitoring and periodic access reviews.
+
+10. Evidence Classification
+
+Evidence ID: EV-09
+
+Assessment ID: IAM-04
+
+Evidence Description: Privileged access management and least-privilege control review.
+
+Source / Reference: NIST SP 800-53 Rev. 5 and CISA official cybersecurity guidance.
+
+Result / Limitation: Privileged access requirements reviewed; actual account permissions, administrative activity and enforcement not tested.
+
+Evidence Type: Documentary Review.
+
 
 ## 8.5 IAM-05 – Account Management and Access Lifecycle Assessment
 
