@@ -56,6 +56,8 @@ The Student-to-Administration traffic does not match the specific Web-to-Databas
 
 EV-03 — Administration-to-management connectivity
 
+Related Test: T01 / N03
+
 Technical interpretation:
 
 - Switch interfaces were previously observed as UP.
@@ -166,9 +168,137 @@ The firewall has connected routes for all four network segments.
 
 This confirms the routing configuration, but does not independently prove end-to-end connectivity between the networks.
 
-| EV-07 | IAM-02 | Password security control review | Official documentation / assessment review | Password policy requirements reviewed; actual system enforcement not tested | Documentary Review |
+Evidence ID
 
-| EV-08 | IAM-03 | MFA requirements and phishing-resistant authentication review | NIST, CISA and FIDO Alliance official documentation | MFA criteria reviewed; actual deployment and enforcement not tested | Documentary Review |
+Related Test
+
+Evidence Description
+
+Source / Tool
+
+Observation
+
+Result
+
+EV-07
+
+T02 / IAM-02
+
+Password security control review
+
+NIST, CISA official documentation and assessment review
+
+Password policy requirements reviewed; actual system enforcement not tested.
+
+Documentary Review
+
+EV-08
+
+T02 / IAM-03
+
+Multi-factor authentication assessment
+
+NIST, CISA and FIDO Alliance official documentation
+
+MFA criteria reviewed; actual deployment and enforcement not tested.
+
+Documentary Review
+
+EV-09
+
+T02 / IAM-04
+
+Privileged Access Management assessment
+
+Official security guidance and assessment review
+
+Privileged access controls, least privilege and administrative monitoring reviewed; implementation not verified.
+
+Documentary Review
+
+EV-10
+
+T02 / IAM-05
+
+Account management and access lifecycle assessment
+
+Official security guidance and assessment review
+
+Account creation, modification, review, suspension and removal requirements reviewed; implementation not verified.
+
+Documentary Review
+
+EV-11
+
+T02 / IAM-06
+
+Access control and authorization assessment
+
+OWASP and official security guidance
+
+Authorization, role-based access and least-privilege requirements reviewed; technical enforcement not verified.
+
+Documentary Review
+
+EV-12
+
+T02 / IAM-07
+
+Authentication monitoring and logging assessment
+
+OWASP and official security guidance
+
+Authentication logging, failed-login monitoring and suspicious activity detection requirements reviewed; live logging not verified.
+
+Documentary Review
+
+EV-13
+
+T02 / IAM-08
+
+Session management and security assessment
+
+OWASP and official security guidance
+
+Session timeout, expiration and secure session handling requirements reviewed; implementation not verified.
+
+Documentary Review
+
+EV-14
+
+T02 / IAM-09
+
+Identity recovery and credential reset assessment
+
+Official security guidance and assessment review
+
+Identity verification and credential recovery requirements reviewed; live recovery controls not tested.
+
+Documentary Review
+
+EV-15
+
+T02 / IAM-10
+
+Identity governance and periodic access review assessment
+
+Official security guidance and assessment review
+
+Periodic access reviews, privileged account reviews and access-removal requirements reviewed; implementation not verified.
+
+Documentary Review
+
+EV-16
+
+T02 / IAM-01
+
+Administrator multi-factor authentication assessment
+
+Scenario-based assessment and official security guidance
+
+Administrator MFA requirements assessed; no live identity platform was available for technical verification.
+
+Not Technically Verified
 
 Important: This is documentary evidence, not proof that a live system enforces the password controls.
 
