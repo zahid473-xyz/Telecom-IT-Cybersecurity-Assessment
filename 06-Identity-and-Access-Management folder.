@@ -44,33 +44,63 @@ Expected Secure Condition
 
 IAM-01
 
-Administrator MFA
+Administrator Multi-Factor Authentication
 
 MFA enabled for privileged accounts
 
 IAM-02
 
-Password security
+Password Security
 
-Strong passwords and secure authentication practices enforced
+Strong password requirements and secure authentication practices enforced
 
 IAM-03
 
-User privileges
+Multi-Factor Authentication
 
-Users receive only the access required for their responsibilities
+Risk-based MFA applied to user and sensitive access
 
 IAM-04
 
-Account management
+Privileged Access Management
 
-Unauthorised, inactive and unnecessary accounts are controlled
+Privileged access restricted according to least-privilege principles
 
 IAM-05
 
-Authentication monitoring
+Account Management and Access Lifecycle
 
-Suspicious login activity is recorded and investigated
+Account creation, modification and removal properly authorized and controlled
+
+IAM-06
+
+Access Control and Authorization
+
+Role-based and server-side authorization enforced
+
+IAM-07
+
+Authentication Monitoring and Logging
+
+Authentication events recorded, monitored and investigated
+
+IAM-08
+
+Session Management and Security
+
+Authenticated sessions securely managed and invalidated
+
+IAM-09
+
+Identity Recovery and Credential Reset
+
+Account recovery and authenticator replacement securely controlled
+
+IAM-10
+
+Identity Governance and Periodic Access Review
+
+User identities, roles and privileges periodically reviewed and approved
 
 5. Assessment Method
 
@@ -221,17 +251,27 @@ https://fidoalliance.org/passkeys/
 
 12. Evidence Classification
 
-Evidence ID: EV-16
+Assessment Evidence
 
-Assessment ID: IAM-01
+Evidence ID
 
-Evidence Description: Administrator MFA security scenario and control review.
+Assessment Area
 
-Source / Reference: Supplied simulated scenario, NIST SP 800-63B-4 and CISA MFA guidance.
+Evidence Description
 
-Result / Limitation: MFA requirement reviewed; simulated password-only administrator scenario identified. Live account configuration and enforcement not tested.
+Evidence Type
 
-Evidence Type: Scenario-Based Documentary Review.
+Status
+
+EV-16
+
+IAM-01 – Administrator Multi-Factor Authentication
+
+Scenario-based documentary assessment of administrator MFA requirements. No live identity platform or MFA configuration was available for technical verification.
+
+Documentary
+
+Not Technically Verified
 
 
 8.2 IAM-02 – Password Security Assessment
@@ -417,17 +457,29 @@ Reference reviewed; implementation not tested
 
 13. Evidence Classification
 
+Assessment Evidence
+
 Evidence ID: EV-07
 
-Assessment ID: IAM-02
+Evidence ID
 
-Evidence Description: Password security requirements and NIST benchmark review.
+Assessment Area
 
-Source / Reference: NIST SP 800-63B-4, CISA and OWASP official guidance.
+Evidence Description
 
-Result / Limitation: Password security requirements reviewed; actual password policy, password storage and authentication enforcement not tested.
+Evidence Type
 
-Evidence Type: Documentary Review.
+Status
+
+EV-07
+
+IAM-02 – Password Security
+
+Documentary review of password security requirements, NIST guidance and the hypothetical weak-password scenario.
+
+Documentary
+
+Implementation Not Verified
 
 
 8.3 IAM-03 – Multi-Factor Authentication (MFA) Assessment
@@ -505,7 +557,29 @@ https://www.cisa.gov/resources-tools/resources/implementing-phishing-resistant-m
 FIDO Alliance – Passkeys.
 https://fidoalliance.org/passkeys/
 
-8. Assessment Findings
+08. Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-08
+
+IAM-03 – Multi-Factor Authentication
+
+Documentary review of MFA requirements and the absence of verified implementation evidence in the simulated environment.
+
+Documentary
+
+Implementation Not Verified
+
+9. Assessment Findings
 
 Finding ID
 
@@ -543,9 +617,13 @@ MFA authentication event logging and monitoring
 
 Requirement reviewed; implementation not tested
 
-Overall Result: Documentary assessment completed. Actual MFA deployment, enforcement and recovery controls remain unverified.
+### 10. Overall Assessment Result
 
-Security Recommendation: Establish risk-based MFA requirements across user accounts, prioritize privileged and remote access, prefer phishing-resistant methods, and protect enrollment and recovery procedures.
+Documentary assessment completed. Actual MFA deployment, enforcement and recovery controls remain unverified.
+
+### 11. Security Recommendation
+
+Establish risk-based MFA requirements across user accounts, prioritize privileged and remote access, prefer phishing-resistant methods, and protect enrollment and recovery procedures.
 
 
 8.4 IAM-04 – Privileged Access Management (PAM) Assessment
@@ -651,7 +729,31 @@ https://csrc.nist.gov/projects/risk-management/sp800-53-controls/release-search
 CISA – Cross-Sector Cybersecurity Performance Goals.
 https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
 
-9. Assessment Findings
+### 9. Assessment Evidence
+
+Evidence Classification
+
+Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-09
+
+IAM-04 – Privileged Access Management
+
+Documentary assessment of privileged account controls, least privilege, administrative activity monitoring and access restrictions.
+
+Documentary
+
+### 10. Assessment Findings
 
 Finding ID
 
@@ -689,24 +791,16 @@ Periodic privileged access reviews
 
 Requirement reviewed; implementation not tested
 
-Overall Result: Documentary assessment completed. Actual privileged account configurations, permissions, administrative activity and access enforcement remain unverified.
+### 11. Overall Assessment Result
 
-Security Recommendation: Implement role-based access control, dedicated administrator accounts, least-privilege permissions, documented authorization, privileged activity monitoring and periodic access reviews.
+Documentary assessment completed. Actual privileged account configurations, permissions, administrative activity and access enforcement remain unverified.
 
-10. Evidence Classification
+### 12. Security Recommendation
 
-Evidence ID: EV-09
+Implement role-based access control, dedicated administrator accounts, least-privilege permissions, documented authorization, privileged activity monitoring and periodic access reviews.
 
-Assessment ID: IAM-04
 
-Evidence Description: Privileged access management and least-privilege control review.
-
-Source / Reference: NIST SP 800-53 Rev. 5 and CISA official cybersecurity guidance.
-
-Result / Limitation: Privileged access requirements reviewed; actual account permissions, administrative activity and enforcement not tested.
-
-Evidence Type: Documentary Review.
-
+Implementation Not Verified
 
 ## 8.5 IAM-05 – Account Management and Access Lifecycle Assessment
 
@@ -775,7 +869,28 @@ This is a documentary security assessment. No live identity management platform 
    
 ### 9. Assessment Evidence
 
-| EV-10 | IAM-05 | User account management and access lifecycle review | NIST SP 800-53, CIS Controls v8.1 and CISA official guidance | Account lifecycle requirements reviewed; actual account creation, modification and removal not tested | Documentary Review |
+Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-10
+
+IAM-05 – Account Management and Access Lifecycle
+
+Documentary assessment of account creation, modification, access review, account suspension and removal procedures.
+
+Documentary
+
+Implementation Not Verified
+
 
 ### 10. Assessment Findings
 
@@ -787,9 +902,13 @@ This is a documentary security assessment. No live identity management platform 
 | IAM-05-F04 | Dormant and inactive account management | Requirement reviewed; implementation not tested |
 | IAM-05-F05 | Periodic user account and access reviews | Requirement reviewed; implementation not tested |
 
-### 11. Overall result:** Documentary assessment completed. Actual account lifecycle processes and access enforcement remain unverified.
+### 11. Overall Assessment Result 
 
-### 12. Security recommendation:** Establish a formal joiner-mover-leaver process, maintain documented account ownership and approvals, promptly revoke unnecessary access, and conduct periodic account reviews.
+Documentary assessment completed. Actual account lifecycle processes and access enforcement remain unverified.
+
+### 12. Security recommendation
+
+Establish a formal joiner-mover-leaver process, maintain documented account ownership and approvals, promptly revoke unnecessary access, and conduct periodic account reviews.
 
 
 ## 8.6 IAM-06 – Access Control and Authorization Assessment
@@ -861,7 +980,28 @@ This assessment uses a simulated environment and documented scenarios. No produc
 
 ### 9. Assessment Evidence
 
-| EV-11 | IAM-06 | Role-based access control and authorization review | OWASP Authorization Guidance and NIST SP 800-53 | Authorization requirements reviewed; live application access enforcement not fully tested | Documentary Review |
+Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-11
+
+IAM-06 – Access Control and Authorization
+
+Documentary assessment of role-based access, authorization enforcement, least privilege and protection against unauthorized access.
+
+Documentary
+
+Implementation Not Verified
+
 
 ### 10. Assessment Findings
 
@@ -873,11 +1013,11 @@ This assessment uses a simulated environment and documented scenarios. No produc
 | IAM-06-F04 | Server-side authorization for protected requests | Requirement reviewed; implementation not tested |
 | IAM-06-F05 | Logging and monitoring of unauthorized access attempts | Requirement reviewed; implementation not tested |
 
-** 11. Overall result:
+### 11. Overall Assessment Result
 
 Documentary assessment completed. Actual role assignments and authorization enforcement remain unverified.
 
-** 12. Security recommendation:
+### 12. Security Recommendation
 
 Implement server-side, deny-by-default authorization checks for every protected resource and operation. Enforce record ownership and role permissions, and log denied access attempts for security monitoring
 
@@ -950,7 +1090,28 @@ This assessment uses documented scenarios and available simulated evidence. No p
 
 ### 9. Assessment Evidence
 
-| EV-12 | IAM-07 | Authentication monitoring, event logging and threat detection review | NIST SP 800-53, OWASP and CISA official guidance | Authentication monitoring requirements reviewed; live logging, alert generation and detection not tested | Documentary Review |
+Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-12
+
+IAM-07 – Authentication Monitoring and Logging
+
+Documentary assessment of authentication event logging, failed login monitoring, suspicious activity detection and log review procedures.
+
+Documentary
+
+Implementation Not Verified
+
 
 ### 10. Assessment Findings
 
@@ -962,11 +1123,11 @@ This assessment uses documented scenarios and available simulated evidence. No p
 | IAM-07-F04 | Authentication log completeness and protection | Requirement reviewed; implementation not tested |
 | IAM-07-F05 | Alert review and incident escalation | Requirement reviewed; operational process not tested |
 
-** 11. Overall result:
+### 11. Overall Assessment Result
 
 Documentary assessment completed. Live authentication logging, alert generation, detection accuracy and incident escalation remain unverified.
 
-** 12. Security recommendation:
+### 12. Security Recommendation
 
 Centralize authentication logs, establish alerts for repeated failures and unusual privileged activity, protect log integrity, and define documented investigation and escalation procedures.
 
@@ -1038,7 +1199,27 @@ This is a documentary assessment. No live university portal or authenticated web
 
 ### 9. Assessment Evidence
 
-| EV-13 | IAM-08 | Session management and authenticated session security review | OWASP Session Management, OWASP ASVS and NIST official guidance | Session security requirements reviewed; live cookie settings, timeout and session invalidation not tested | Documentary Review |
+Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-13
+
+IAM-08 – Session Management and Security
+
+Documentary assessment of session timeout, session expiration, secure session handling and protection against session misuse.
+
+Documentary
+
+Implementation Not Verified
 
 ### 10. Assessment Findings
 
@@ -1050,15 +1231,13 @@ This is a documentary assessment. No live university portal or authenticated web
 | IAM-08-F04 | Logout and server-side session invalidation | Requirement reviewed; implementation not tested |
 | IAM-08-F05 | Protection against session hijacking and fixation | Requirement reviewed; implementation not tested |
 
-** 11. Overall result:
+### 11. Overall Assessment Result
 
 Documentary assessment completed. Actual session configuration, expiration behaviour and session invalidation remain unverified.
 
-** 12. Security recommendation:
+### 12. Security Recommendation
 
 Use secure session cookies, regenerate session identifiers after authentication and privilege changes, enforce idle and absolute timeouts, and invalidate server-side sessions on logout.
-
-Technical note: Keep the distinction between cookie attributes and server-side session controls. Secure, HttpOnly and SameSite are cookie attributes; logout invalidation must also be enforced server-side.
 
 
 ## 8.9 IAM-09 – Identity Recovery and Credential Reset Assessment
@@ -1128,8 +1307,28 @@ This is a documentary assessment. No live identity provider or account recovery 
 
 ### 9. Assessment Evidence
 
-Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
-EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-63B-4, OWASP Forgot Password and MFA Cheat Sheets, and CISA guidance	Account recovery requirements reviewed; live password reset, recovery token and MFA replacement controls not tested	Documentary Review
+Assessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-14
+
+IAM-09 – Identity Recovery and Credential Reset
+
+Documentary assessment of identity verification, account recovery, credential reset and protection against unauthorized recovery requests.
+
+Documentary
+
+Implementation Not Verified
+
 
 ### 10. Assessment Findings
 
@@ -1141,11 +1340,11 @@ EV-14	IAM-09	Identity recovery and credential reset security review	NIST SP 800-
 | IAM-09-F04 | Secure, time-limited and single-use reset tokens | Requirements reviewed; implementation not tested |
 | IAM-09-F05 | Recovery event logging and user notification | Requirements reviewed; implementation not tested |
 
-### 11. Overall Result
+### 11. Overall Assessment Result
 
 Documentary assessment completed. Live account recovery workflows remain unverified.
 
-### 12. Recommendation
+### 12. Security Recommendation
 
 Implement verified recovery channels, single-use expiring reset tokens, secure MFA authenticator replacement, and recovery-event logging with user notifications.
 
@@ -1217,8 +1416,28 @@ No live identity governance platform, user directory or enterprise access-review
 
 ### 9. Assessment Evidence
 
-Evidence ID	Assessment ID	Evidence Description	Source / Reference	Result / Limitation	Evidence Type
-EV-15	IAM-10	Identity governance and periodic access review assessment	NIST SP 800-53 Rev. 5, CIS Critical Security Controls v8.1	Access-review requirements examined; live user access reviews and remediation not tested	Documentary Review
+EAssessment Evidence
+
+Evidence ID
+
+Assessment Area
+
+Evidence Description
+
+Evidence Type
+
+Status
+
+EV-15
+
+IAM-10 – Identity Governance and Periodic Access Review
+
+Documentary assessment of periodic access reviews, privileged access reviews, approval records and removal of unnecessary privileges.
+
+Documentary
+
+Implementation Not Verified
+
 
 ### 10. Assessment Findings
 
@@ -1237,5 +1456,4 @@ Documentary assessment completed. Actual access-review execution and remediation
 ### 12. Security Recommendation
 
 Establish scheduled access reviews, prioritize privileged accounts, require documented approval, and track removal of unnecessary privileges to closure.
-
 
